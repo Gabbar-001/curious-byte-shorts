@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:52:25.967226",
+  "updated_at": "2026-11-29T01:45:04.067993",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -679,6 +679,23 @@
         "Ancient Wonders & Archaeological Enigmas": 30,
         "Space & Universal Paradoxes": 10,
         "Dark Science & Human Body Mysteries": 10
+      }
+    },
+    {
+      "timestamp": "2026-11-29T01:45:04.067810",
+      "date": "2026-11-29",
+      "ai_executive_summary": "We are aggressively purging the 'Deep Ocean' obsession to execute a hard pivot into 'Aggressive Relatability,' focusing on universal human glitches and regional rivalries to trigger immediate audience identification and comment-section debate.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The Kerala-Karnataka Weather Border: Why your weather app is literally lying to you the moment you cross state lines.",
+        "The 6-Second Football Keeper Myth: Why every goalie is breaking the laws of physics and the rules of the game right in front of the referee.",
+        "The 'Doorway Effect' Glitch: Why your brain deletes your memory the second you enter a room and why it\u2019s not you, it\u2019s a hardware bug."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
       }
     }
   ]

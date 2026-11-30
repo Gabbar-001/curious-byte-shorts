@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:10:24.904419",
+  "updated_at": "2026-11-30T17:52:36.305302",
   "total_candidates": 90,
   "candidates": [
     {
@@ -171,18 +171,25 @@
       "source_url": "https://phys.org/news/2026-11-lunar-craters-free-shields-moon.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Webb discovers farthest 'little red dot' from universe's first 500 million years",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-11-webb-farthest-red-dot-universe.html"
-    },
-    {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "LSD and psilocybin leave surprisingly different marks on the brain",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a microscopic \u201cdragon ball\u201d inside a mysterious deep-sea creature",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
     },
     {
       "source": "ScienceDaily",
@@ -414,13 +421,6 @@
       "topic": "A 50-year-old theory about evolution may have been wrong all along",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261119194538.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "CERN scientists finally find evidence of a particle decay so rare it took 40 years to detect",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm"
     }
   ]
 }

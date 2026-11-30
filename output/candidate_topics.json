@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:52:31.728245",
+  "updated_at": "2026-11-30T02:10:24.904419",
   "total_candidates": 90,
   "candidates": [
     {
@@ -50,6 +50,13 @@
       "topic": "Earth\u2019s tectonic engine may have switched on 2.5 billion years ago",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Black hole collisions may obey a surprisingly simple law of nature",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm"
     },
     {
       "source": "ScienceDaily",
@@ -129,11 +136,18 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261120071305.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Why do farts smell so bad? The secret is brewing in your gut",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "A distant galaxy may host two supermassive black holes merging into one",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261118065521.htm"
+      "source_url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Tiny black holes could have heated the early universe more quietly than expected",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
     },
     {
       "source": "Phys.org Space",
@@ -166,6 +180,20 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
@@ -176,6 +204,13 @@
       "topic": "Why damaged nerves struggle to heal may come down to a single protein",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Ice at Mars\u2019 north pole is far cleaner than scientists thought",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
     },
     {
       "source": "ScienceDaily",
@@ -386,41 +421,6 @@
       "topic": "CERN scientists finally find evidence of a particle decay so rare it took 40 years to detect",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists turn Moon dust into LEGO-like bricks for future lunar bases",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists say the human family tree may need a radical rewrite",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261118074039.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Experimental compound burns fat without sacrificing muscle",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261118073918.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists tested 212 plant-based foods. Every single one contained fungal toxins",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261118073749.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A 3-million-year-old child just made human evolution far more complicated",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261118065531.htm"
     }
   ]
 }

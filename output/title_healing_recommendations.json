@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-30T17:52:44.444579",
-  "channel_median_views": 3,
-  "total_underperformers_analyzed": 311,
+  "generated_at": "2026-12-01T07:54:25.410772",
+  "channel_median_views": 1,
+  "total_underperformers_analyzed": 310,
   "recommendations": [
+    {
+      "video_id": "E_ZqBjvbqXM",
+      "current_title": "3 Cosmic Facts That Will Blow Your Mind #Shorts",
+      "views": 0,
+      "likes": 0,
+      "publish_time": null,
+      "recommended_replacement_titles": [
+        "Why 3 Cosmic Facts That Confused Every Scientist #Shorts",
+        "The Truth About 3 Cosmic Facts That Nobody Told You #Shorts",
+        "What Really Happens With 3 Cosmic Facts That? #Shorts"
+      ],
+      "recommended_action": "Update title and thumbnail text to create a high-stakes curiosity gap."
+    },
     {
       "video_id": "4jTTEF0IwEY",
       "current_title": "What Happens To Your Body In Pure Space? \ud83d\udc68\u200d\ud83d\ude80 #Shorts",
@@ -117,19 +130,6 @@
         "Why Trees Are Secretly Talking Confused Every Scientist #Shorts",
         "The Truth About Trees Are Secretly Talking Nobody Told You #Shorts",
         "What Really Happens With Trees Are Secretly Talking? #Shorts"
-      ],
-      "recommended_action": "Update title and thumbnail text to create a high-stakes curiosity gap."
-    },
-    {
-      "video_id": "TC4NhIoRwps",
-      "current_title": "The Deepest Hole on Earth: Why We Stopped #Shorts",
-      "views": 2,
-      "likes": 0,
-      "publish_time": null,
-      "recommended_replacement_titles": [
-        "Why The Deepest Hole on Confused Every Scientist #Shorts",
-        "The Truth About The Deepest Hole on Nobody Told You #Shorts",
-        "What Really Happens With The Deepest Hole on? #Shorts"
       ],
       "recommended_action": "Update title and thumbnail text to create a high-stakes curiosity gap."
     }

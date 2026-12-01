@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:54:25.400455",
+  "updated_at": "2026-12-01T17:53:34.432898",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -758,6 +758,23 @@
         "The Kerala-Karnataka Rain Divide: Why your weather app is literally lying to you the second you cross the border into the rain shadow.",
         "The 'Hidden' Cricket Rule: Why the 'Mankad' dismissal is the most hated, yet perfectly legal, tactical genius move in the game.",
         "The 'Doorway Effect' Glitch: Why your brain deletes your memory the moment you enter a room and how to trigger an instant system 'undo'."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-01T17:53:34.432786",
+      "date": "2026-12-01",
+      "ai_executive_summary": "We are pivoting away from 'infotainment' and into 'relatable validation,' focusing on high-friction daily annoyances and regional rivalries that force viewers to comment in self-defense or shared frustration. By highlighting 'glitches' in the user's daily life, we bypass the need for abstract knowledge and trigger an immediate 'Wait, that's me!' response.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The Kerala-Karnataka 'Rain Shadow' Scam: Why your weather app is gaslighting you the second you cross the border into the rain shadow.",
+        "The 6-Second Football Keeper Heist: Why every goalkeeper is legally required to release the ball in 6 seconds, yet refs ignore the rule because of an unwritten 'spirit of the game' code.",
+        "The 'Doorway Effect' Glitch: Why your brain deletes your memory the second you walk through a door and how it\u2019s actually a hardware bug in your hippocampus."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

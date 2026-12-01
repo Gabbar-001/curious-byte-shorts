@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:54:23.127839",
+  "updated_at": "2026-12-01T17:52:14.181433",
   "total_candidates": 90,
   "candidates": [
     {
@@ -148,6 +148,13 @@
       "topic": "Interstellar solar sails hit a bizarre problem at 75% of light speed",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261120071305.htm"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "A black hole's singularity may lie forever out of reach for certain quantum probes",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html"
     },
     {
       "source": "Phys.org Space",
@@ -414,13 +421,6 @@
       "topic": "A giant star swallowed another star. James Webb reveals the aftermath",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261120075556.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Voyager 1 is now so far away that light takes 24 hours to reach it",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm"
     }
   ]
 }

@@ -1,26 +1,33 @@
 {
-  "last_updated": "2026-12-01T02:24:25.408200+00:00",
+  "last_updated": "2026-12-01T12:23:34.443141+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 4302,
-  "median_views": 1,
+  "total_channel_views": 11329,
+  "median_views": 3,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 4302,
-      "avg_views_per_video": 6.3,
-      "avg_velocity_per_hour": 0.02,
-      "raw_performance_score": 4.8,
+      "total_views": 11329,
+      "avg_views_per_video": 16.5,
+      "avg_velocity_per_hour": 0.03,
+      "raw_performance_score": 12.1,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 6.3,
-      "win_rate_pct": 42.5
+      "avg_views": 16.5,
+      "win_rate_pct": 47.7
     }
   },
   "breakout_hits": [
+    {
+      "title": "The Secret Frequency of the Hypogeum #Shorts",
+      "topic": "The Secret Frequency of the Hypogeum #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 949,
+      "hook": ""
+    },
     {
       "title": "The Invisible Monster Pulling Our Galaxy #Shorts",
       "topic": "The Invisible Monster Pulling Our Galaxy #Shorts",
@@ -32,28 +39,21 @@
       "title": "The Universe Could End Before You Finish This Sentence #Shorts",
       "topic": "The Universe Could End Before You Finish This Sentence #Shorts",
       "pillar": "General Science & Curiosities",
+      "views": 631,
+      "hook": ""
+    },
+    {
+      "title": "The Stone Chamber That Triggers Your Brain #Shorts",
+      "topic": "The Stone Chamber That Triggers Your Brain #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 548,
+      "hook": ""
+    },
+    {
+      "title": "The Universe Could End Before You Finish This Sentence #Shorts",
+      "topic": "The Universe Could End Before You Finish This Sentence #Shorts",
+      "pillar": "General Science & Curiosities",
       "views": 485,
-      "hook": ""
-    },
-    {
-      "title": "The Cells In Your Body That Aren't Yours #Shorts",
-      "topic": "The Cells In Your Body That Aren't Yours #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 393,
-      "hook": ""
-    },
-    {
-      "title": "Something Is Pulling Our Galaxy Into The Void #Shorts",
-      "topic": "Something Is Pulling Our Galaxy Into The Void #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 379,
-      "hook": ""
-    },
-    {
-      "title": "The Living Light Of The Earth's Deepest Caves #Shorts",
-      "topic": "The Living Light Of The Earth's Deepest Caves #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 211,
       "hook": ""
     }
   ],
@@ -61,6 +61,12 @@
     {
       "title": "Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts",
       "topic": "Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
+      "title": "Why China Can\u2019t Master Football #Shorts",
+      "topic": "Why China Can\u2019t Master Football #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },
@@ -77,12 +83,6 @@
       "views": 0
     },
     {
-      "title": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
-      "topic": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
       "title": "Why your mouth mimics scissors? #Shorts",
       "topic": "Why your mouth mimics scissors? #Shorts",
       "pillar": "General Science & Curiosities",
@@ -90,6 +90,15 @@
     }
   ],
   "spin_off_recommendations": [
+    {
+      "parent_title": "The Secret Frequency of the Hypogeum #Shorts",
+      "parent_views": 949,
+      "suggested_sequels": [
+        "Part 2: What happened next with The Secret Frequency of the Hypogeum #Shorts",
+        "The Secret Science Behind The Secret Frequency of the Hypogeum #Shorts",
+        "3 Things Everyone Missed About The Secret Frequency of the Hypogeum #Shorts"
+      ]
+    },
     {
       "parent_title": "The Invisible Monster Pulling Our Galaxy #Shorts",
       "parent_views": 696,
@@ -101,22 +110,13 @@
     },
     {
       "parent_title": "The Universe Could End Before You Finish This Sentence #Shorts",
-      "parent_views": 485,
+      "parent_views": 631,
       "suggested_sequels": [
         "Part 2: What happened next with The Universe Could End Before You Finish This Sentence #Shorts",
         "The Secret Science Behind The Universe Could End Before You Finish This Sentence #Shorts",
         "3 Things Everyone Missed About The Universe Could End Before You Finish This Sentence #Shorts"
       ]
-    },
-    {
-      "parent_title": "The Cells In Your Body That Aren't Yours #Shorts",
-      "parent_views": 393,
-      "suggested_sequels": [
-        "Part 2: What happened next with The Cells In Your Body That Aren't Yours #Shorts",
-        "The Secret Science Behind The Cells In Your Body That Aren't Yours #Shorts",
-        "3 Things Everyone Missed About The Cells In Your Body That Aren't Yours #Shorts"
-      ]
     }
   ],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (485 views) / 'The Cells In Your Body That Aren't Yours #Shorts' (393 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts', 'Why You Forget Everything As Soon As You Walk In A Room #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts', 'Why China Can\u2019t Master Football #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

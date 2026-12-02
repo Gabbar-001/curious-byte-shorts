@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-01T12:23:34.443141+00:00",
+  "last_updated": "2026-12-02T10:59:16.389065+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11329,
+  "total_channel_views": 11358,
   "median_views": 3,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11329,
+      "total_views": 11358,
       "avg_views_per_video": 16.5,
       "avg_velocity_per_hour": 0.03,
       "raw_performance_score": 12.1,
@@ -17,7 +17,7 @@
     "Shock": {
       "attempts": 687,
       "avg_views": 16.5,
-      "win_rate_pct": 47.7
+      "win_rate_pct": 48.2
     }
   },
   "breakout_hits": [
@@ -65,12 +65,6 @@
       "views": 0
     },
     {
-      "title": "Why China Can\u2019t Master Football #Shorts",
-      "topic": "Why China Can\u2019t Master Football #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
       "title": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "topic": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "pillar": "General Science & Curiosities",
@@ -85,6 +79,12 @@
     {
       "title": "Why your mouth mimics scissors? #Shorts",
       "topic": "Why your mouth mimics scissors? #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
+      "title": "Why Your Brain Deletes Your Passwords #Shorts",
+      "topic": "Why Your Brain Deletes Your Passwords #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     }
@@ -118,5 +118,5 @@
       ]
     }
   ],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts', 'Why China Can\u2019t Master Football #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts', 'Why You Forget Everything As Soon As You Walk In A Room #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

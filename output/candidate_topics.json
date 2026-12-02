@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:52:14.181433",
+  "updated_at": "2026-12-02T16:29:04.539273",
   "total_candidates": 90,
   "candidates": [
     {
@@ -40,9 +40,9 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Two massive stars may be secretly feeding the Milky Way\u2019s supermassive black hole",
-      "viral_potential_score": 72,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm"
+      "topic": "A star exploded nearly 850 years ago but somehow survived",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
     },
     {
       "source": "ScienceDaily",
@@ -152,6 +152,20 @@
     {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
+      "topic": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Enceladus' icy plumes reveal secrets beneath its surface",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-enceladus-icy-plumes-reveal-secrets.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
       "topic": "A black hole's singularity may lie forever out of reach for certain quantum probes",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html"
@@ -185,11 +199,18 @@
       "source_url": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Scientists discover quasar formed within a mere 630 million years of the Big Bang, setting a record",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-11-scientists-quasar-mere-million-years.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "New drug burns fat even on a diet packed with fat and sugar",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
     },
     {
       "source": "ScienceDaily",
@@ -197,6 +218,20 @@
       "topic": "This bullet-stopping metal foam could make cars dramatically safer",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA captures a restless Russian volcano rising above a sea of clouds",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
     },
     {
       "source": "ScienceDaily",
@@ -386,41 +421,6 @@
       "topic": "Mysterious new viruses reveal a missing link in evolution",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A galactic shock wave could rewrite the map of the Milky Way",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261122060329.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Einstein\u2019s 120-year-old theory may be missing something big about the Big Bang",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261121221119.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Einstein\u2019s relativity just upended a fundamental rule of chemistry",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Time may be far stranger than we realize. Scientists have a way to test it",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261120075558.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A giant star swallowed another star. James Webb reveals the aftermath",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261120075556.htm"
     }
   ]
 }

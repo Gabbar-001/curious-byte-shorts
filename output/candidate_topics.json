@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:29:04.539273",
+  "updated_at": "2026-12-03T17:52:22.734707",
   "total_candidates": 90,
   "candidates": [
     {
@@ -36,6 +36,13 @@
       "topic": "A mysterious gap hints at black holes born from stars that never exploded",
       "viral_potential_score": 72,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261121221126.htm"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Hundreds of black holes are revealing secrets of the universe",
+      "viral_potential_score": 72,
+      "source_url": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html"
     },
     {
       "source": "ScienceDaily",
@@ -136,18 +143,18 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261121221130.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Common medications may secretly rewire your gut, with effects lasting for years",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261120071501.htm"
+      "source_url": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Interstellar solar sails hit a bizarre problem at 75% of light speed",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Gaia catalog adds stars, exoplanets and black holes",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261120071305.htm"
+      "source_url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
     },
     {
       "source": "Phys.org Space",
@@ -171,34 +178,6 @@
       "source_url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Nearby black holes could disrupt a pulsar's cosmic clock",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "A distant galaxy may host two supermassive black holes merging into one",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Tiny black holes could have heated the early universe more quietly than expected",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html"
-    },
-    {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -215,6 +194,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "This bullet-stopping metal foam could make cars dramatically safer",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
@@ -222,9 +208,37 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Galileo may have built a remarkable telescope that history forgot",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "NASA captures a restless Russian volcano rising above a sea of clouds",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
     },
     {
       "source": "ScienceDaily",
@@ -239,6 +253,20 @@
       "topic": "LSD and psilocybin leave surprisingly different marks on the brain",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Lab-grown human embryo models have a surprising problem",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm"
     },
     {
       "source": "ScienceDaily",
@@ -393,34 +421,6 @@
       "topic": "Physicists just sent an unblockable message through a brick wall using gravity",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "New nose drops restore youthful memory and fight Alzheimer\u2019s in aging mice",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "This tiny spider named after Stephen Colbert has a genome 50% larger than a human\u2019s",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261122060343.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Archaeologists reveal a powerful Iron Age king may have been a woman",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Mysterious new viruses reveal a missing link in evolution",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm"
     }
   ]
 }

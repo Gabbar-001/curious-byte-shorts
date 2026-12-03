@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:29:16.382133",
+  "updated_at": "2026-12-03T17:52:26.840161",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -792,6 +792,23 @@
         "The 'Border Weather' Glitch: Why your phone app is lying to you when you drive from Kerala into the rain-shadow of Karnataka, and why the geography is to blame.",
         "The 6-Second Football Keeper 'Heist': Why every goalie is technically breaking the laws of the game for 80% of every match, and why your local referee is letting them get away with it.",
         "The 'Doorway Effect' Brain Crash: Why your hippocampus literally deletes your 'To-Do' list every time you walk into a new room\u2014and why you aren't actually losing your mind."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-03T17:52:26.839890",
+      "date": "2026-12-03",
+      "ai_executive_summary": "We are doubling down on high-friction 'Relatability' by highlighting the invisible, frustrating rules and glitches that dominate our daily lives, ensuring viewers feel compelled to share their personal experiences in the comments.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Scam: Why crossing from Kerala into Karnataka feels like the climate is gaslighting you, and why your weather app is actually lying.",
+        "The 6-Second Football Heist: Why goalkeepers commit a tactical crime every game by ignoring the rules, and why your team is losing because the ref is 'blind'.",
+        "The 'Phantom Vibration' Glitch: Why your thigh is hallucinating notifications and your brain is technically gaslighting your entire nervous system."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

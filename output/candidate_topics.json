@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:52:16.873827",
+  "updated_at": "2026-12-05T02:27:55.392359",
   "total_candidates": 90,
   "candidates": [
     {
@@ -120,6 +120,13 @@
       "topic": "Ancient rocks from the Moon\u2019s far side rewrite the Solar System\u2019s violent past",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
     },
     {
       "source": "Phys.org Space",
@@ -414,13 +421,6 @@
       "topic": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Earth's next ice age may have already begun. Global warming stopped it",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm"
     }
   ]
 }

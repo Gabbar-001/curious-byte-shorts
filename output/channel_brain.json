@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05T12:22:28.756254+00:00",
+  "last_updated": "2026-12-05T20:38:41.389244+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11429,
+  "total_channel_views": 11385,
   "median_views": 3,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11429,
+      "total_views": 11385,
       "avg_views_per_video": 16.6,
       "avg_velocity_per_hour": 0.03,
       "raw_performance_score": 12.2,
@@ -17,7 +17,7 @@
     "Shock": {
       "attempts": 687,
       "avg_views": 16.6,
-      "win_rate_pct": 49.1
+      "win_rate_pct": 48.2
     }
   },
   "breakout_hits": [

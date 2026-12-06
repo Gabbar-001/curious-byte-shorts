@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:52:28.748026",
+  "updated_at": "2026-12-06T02:08:41.382083",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -860,6 +860,23 @@
         "The 'Rain Shadow' Gaslight: Why crossing from Kerala to Karnataka makes your weather app look like a liar, and why it's not a glitch\u2014it's geography bullying you.",
         "The 6-Second Football Heist: Why your goalkeeper is stealing time in every single match and why the referee is legally required to stop them (but never does).",
         "The 'Voice Cringe' Glitch: Why your own voice sounds 'wrong' to you on video and why your brain is technically gaslighting your ears."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-06T02:08:41.381886",
+      "date": "2026-12-06",
+      "ai_executive_summary": "We are doubling down on 'Aggressive Relatability' by highlighting localized geographic frustrations and universal physiological errors that viewers experience daily. The strategy leverages the 'us vs them' regional rivalry and the 'why am I like this' self-reflection to force high-velocity comment interactions.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Scam: Why your weather app is gaslighting you the second you drive from the drenched Kerala border into the dry Karnataka plains.",
+        "The 6-Second Football Heist: Why your favorite goalkeeper is technically committing a legal crime in 90% of matches and why your referee is actively ignoring it.",
+        "The 'Doorway Effect' Brain Crash: Why your hippocampus force-quits your memory every time you enter a new room and why you\u2019re not actually losing your mind."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

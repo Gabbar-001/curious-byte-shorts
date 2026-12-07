@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-06T17:52:14.872527",
+  "updated_at": "2026-12-07T02:10:36.373464",
   "total_candidates": 90,
   "candidates": [
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Earth's core may be leaking a 4.5-billion-year-old secret",
-      "viral_potential_score": 72,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm"
-    },
     {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
@@ -152,6 +145,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
@@ -194,9 +194,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The same physics that holds matter together could be driving the universe apart",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "New drug burns fat even on a diet packed with fat and sugar",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm"
     },
     {
       "source": "ScienceDaily",
@@ -222,6 +236,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "One in five cancers may share the same hidden weakness",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Two gorillas form an ingenious \u201cliving ladder\u201d to outsmart an electric fence",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
@@ -239,6 +260,13 @@
       "topic": "This bullet-stopping metal foam could make cars dramatically safer",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm"
     },
     {
       "source": "ScienceDaily",
@@ -393,34 +421,6 @@
       "topic": "Scientists identify two ages when children may be most vulnerable to screen time",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "This 345-million-year-old fossil had scientists fooled for decades",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The surprising reason women seem better at multitasking than men",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "For decades, scientists may have misunderstood how brain cells work",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm"
     }
   ]
 }

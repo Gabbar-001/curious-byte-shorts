@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:10:38.857204",
+  "updated_at": "2026-12-07T17:56:57.600711",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -911,6 +911,23 @@
         "The 'Border Climate' Gaslight: Why your weather app is legally lying to you the exact moment you cross from the Kerala monsoon into the Karnataka rain-shadow.",
         "The 'Cricket Powerplay' Lie: Why the fielding restrictions in T20 are actually a mathematical prank against the bowlers that nobody talks about.",
         "The 'Falling Dream' Jolt: Why your brain thinks you are literally dying every time you fall asleep and decides to 'reboot' your entire body with a physical twitch."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-07T17:56:57.540123",
+      "date": "2026-12-07",
+      "ai_executive_summary": "We are doubling down on 'System Glitch' framing to turn relatable biological bugs and regional environmental annoyances into high-friction social currency. By positioning these experiences as 'secret flaws' in reality, we force viewers to validate their own experiences in the comments.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Gaslight: Why your weather app isn't broken\u2014it's the geography of the Western Ghats literally deleting the clouds between Kerala and Karnataka.",
+        "The 6-Second Goalkeeper Heist: Why your favorite keeper breaks the rule 10 times a match and why the ref is legally 'blind' to it.",
+        "The 'Phantom Vibration' Syndrome: Why your pocket is lying to you and your brain has developed a 21st-century nervous tic."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

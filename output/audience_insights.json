@@ -1,8 +1,14 @@
 {
-  "analyzed_at": "2026-12-07T02:10:35.759530",
+  "analyzed_at": "2026-12-07T17:53:05.761392",
   "top_performing_videos_analyzed": 15,
   "live_comments_found": 0,
-  "audience_cravings": [],
+  "audience_cravings": [
+    {
+      "craving": "Endless Earth Catastrophes & Subterranean Terrors",
+      "reason": "'The Town That Has Been Burning For 60 Years' holds top retention. Viewers obsess over runaway geological fires and subterranean voids.",
+      "recommended_angle": "Unstoppable forces of nature, underground toxic fires, sinkholes, and bottomless rifts."
+    }
+  ],
   "extracted_questions": [],
   "sequel_requests": [],
   "recommended_sequel_concepts": [

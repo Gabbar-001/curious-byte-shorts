@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:10:36.373464",
+  "updated_at": "2026-12-07T17:53:06.476714",
   "total_candidates": 90,
   "candidates": [
     {
@@ -8,6 +8,13 @@
       "topic": "Hundreds of black holes are revealing secrets of the universe",
       "viral_potential_score": 72,
       "source_url": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A natural antibiotic disarms a deadly fungus without killing it",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm"
     },
     {
       "source": "ScienceDaily",
@@ -22,6 +29,13 @@
       "topic": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Astronomers are running out of time to study a bizarre giant planet",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm"
     },
     {
       "source": "ScienceDaily",
@@ -80,20 +94,6 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A space telescope hunting for dark matter just discovered something unexpected",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm"
-    },
-    {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
       "topic": "Gaia unveils 2-billion-star map of our galaxy and beyond",
@@ -138,9 +138,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Popular joint pain supplement glucosamine linked to faster Alzheimer\u2019s progression",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Stretching diamonds unlocks a hidden quantum power",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
     },
     {
       "source": "ScienceDaily",
@@ -173,6 +187,20 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Scientists discover fish from the 1800s still swimming in an American river",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
@@ -183,6 +211,13 @@
       "topic": "Archaeologists discover 40,000-year-old masterpieces named \u201cfind of the year\u201d",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "New cancer drug shrinks tumors by targeting a once \u201cundruggable\u201d mutation",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm"
     },
     {
       "source": "ScienceDaily",
@@ -386,41 +421,6 @@
       "topic": "Ice at Mars\u2019 north pole is far cleaner than scientists thought",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists turn one of the world\u2019s hardest-to-recycle plastics into high-performance lubricating oil",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists identify two ages when children may be most vulnerable to screen time",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
     }
   ]
 }

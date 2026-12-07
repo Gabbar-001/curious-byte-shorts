@@ -1,26 +1,33 @@
 {
-  "last_updated": "2026-12-06T20:40:38.864590+00:00",
+  "last_updated": "2026-12-07T12:26:57.607981+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11459,
+  "total_channel_views": 12772,
   "median_views": 3,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11459,
-      "avg_views_per_video": 16.7,
+      "total_views": 12772,
+      "avg_views_per_video": 18.6,
       "avg_velocity_per_hour": 0.03,
-      "raw_performance_score": 12.3,
+      "raw_performance_score": 13.6,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 16.7,
-      "win_rate_pct": 49.8
+      "avg_views": 18.6,
+      "win_rate_pct": 48.8
     }
   },
   "breakout_hits": [
+    {
+      "title": "The Town That Has Been Burning For 60 Years #Shorts",
+      "topic": "The Town That Has Been Burning For 60 Years #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 1370,
+      "hook": ""
+    },
     {
       "title": "The Secret Frequency of the Hypogeum #Shorts",
       "topic": "The Secret Frequency of the Hypogeum #Shorts",
@@ -48,19 +55,12 @@
       "pillar": "General Science & Curiosities",
       "views": 548,
       "hook": ""
-    },
-    {
-      "title": "The Universe Could End Before You Finish This Sentence #Shorts",
-      "topic": "The Universe Could End Before You Finish This Sentence #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 485,
-      "hook": ""
     }
   ],
   "underperforming_patterns": [
     {
-      "title": "Why China Can\u2019t Master Football #Shorts",
-      "topic": "Why China Can\u2019t Master Football #Shorts",
+      "title": "Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts",
+      "topic": "Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },
@@ -77,8 +77,8 @@
       "views": 0
     },
     {
-      "title": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
-      "topic": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
+      "title": "Why China Crushes Olympics But Fails at Football? #Shorts",
+      "topic": "Why China Crushes Olympics But Fails at Football? #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },
@@ -90,6 +90,15 @@
     }
   ],
   "spin_off_recommendations": [
+    {
+      "parent_title": "The Town That Has Been Burning For 60 Years #Shorts",
+      "parent_views": 1370,
+      "suggested_sequels": [
+        "Part 2: What happened next with The Town That Has Been Burning For 60 Years #Shorts",
+        "The Secret Science Behind The Town That Has Been Burning For 60 Years #Shorts",
+        "3 Things Everyone Missed About The Town That Has Been Burning For 60 Years #Shorts"
+      ]
+    },
     {
       "parent_title": "The Secret Frequency of the Hypogeum #Shorts",
       "parent_views": 949,
@@ -107,16 +116,7 @@
         "The Secret Science Behind The Invisible Monster Pulling Our Galaxy #Shorts",
         "3 Things Everyone Missed About The Invisible Monster Pulling Our Galaxy #Shorts"
       ]
-    },
-    {
-      "parent_title": "The Universe Could End Before You Finish This Sentence #Shorts",
-      "parent_views": 631,
-      "suggested_sequels": [
-        "Part 2: What happened next with The Universe Could End Before You Finish This Sentence #Shorts",
-        "The Secret Science Behind The Universe Could End Before You Finish This Sentence #Shorts",
-        "3 Things Everyone Missed About The Universe Could End Before You Finish This Sentence #Shorts"
-      ]
     }
   ],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why China Can\u2019t Master Football #Shorts', 'Why You Forget Everything As Soon As You Walk In A Room #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Town That Has Been Burning For 60 Years #Shorts' (1370 views) / 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts', 'Why You Forget Everything As Soon As You Walk In A Room #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

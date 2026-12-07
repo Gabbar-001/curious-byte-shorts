@@ -1,32 +1,32 @@
 {
-  "scanned_at": "2026-12-07T02:10:29.399653",
-  "total_viral_shorts_tracked": 51,
+  "scanned_at": "2026-12-07T17:53:02.325883",
+  "total_viral_shorts_tracked": 49,
   "top_performing_breakouts": [
-    {
-      "video_id": "s86-Z-CbaHA",
-      "title": "The Banach\u2013Tarski Paradox",
-      "views": 49227029,
-      "view_text": "49,227,029 views",
-      "channel": "Vsauce",
-      "published_ago": "11y ago",
-      "url": "https://www.youtube.com/shorts/s86-Z-CbaHA",
-      "search_niche": "shorts space paradoxes"
-    },
     {
       "video_id": "sNhhvQGsMEc",
       "title": "The Fermi Paradox \u2014 Where Are All The Aliens? (1/2)",
-      "views": 35573163,
-      "view_text": "35,573,163 views",
+      "views": 35574450,
+      "view_text": "35,574,450 views",
       "channel": "Kurzgesagt \u2013 In a Nutshell",
       "published_ago": "11y ago",
       "url": "https://www.youtube.com/shorts/sNhhvQGsMEc",
       "search_niche": "shorts space paradoxes"
     },
     {
+      "video_id": "pVDqiYIxvdA",
+      "title": "33 AMAZING SCIENCE EXPERIMENTS! Compilation | Best of the Year",
+      "views": 33919483,
+      "view_text": "33,919,483 views",
+      "channel": "Fun Science",
+      "published_ago": "4y ago",
+      "url": "https://www.youtube.com/shorts/pVDqiYIxvdA",
+      "search_niche": "shorts science facts mind blowing"
+    },
+    {
       "video_id": "PaErPyEnDvk",
       "title": "What\u2019s Hiding at the Most Solitary Place on Earth? The Deep Sea",
-      "views": 25862860,
-      "view_text": "25,862,860 views",
+      "views": 25864389,
+      "view_text": "25,864,389 views",
       "channel": "Kurzgesagt \u2013 In a Nutshell",
       "published_ago": "7y ago",
       "url": "https://www.youtube.com/shorts/PaErPyEnDvk",
@@ -35,8 +35,8 @@
     {
       "video_id": "Xyz0NpURbGY",
       "title": "10 Scary Yet Beautiful Facts About Space & Us",
-      "views": 23155726,
-      "view_text": "23,155,726 views",
+      "views": 23155742,
+      "view_text": "23,155,742 views",
       "channel": "The Top Tens",
       "published_ago": "10y ago",
       "url": "https://www.youtube.com/shorts/Xyz0NpURbGY",
@@ -45,8 +45,8 @@
     {
       "video_id": "mzeN0BXR4e0",
       "title": "Why Deep Sea Creatures Get Creepier the Deeper You Go",
-      "views": 17356790,
-      "view_text": "17,356,790 views",
+      "views": 17358609,
+      "view_text": "17,358,609 views",
       "channel": "Mr. Science",
       "published_ago": "1y ago",
       "url": "https://www.youtube.com/shorts/mzeN0BXR4e0",
@@ -55,8 +55,8 @@
     {
       "video_id": "isdLel273rQ",
       "title": "The Paradox of an Infinite Universe",
-      "views": 12857567,
-      "view_text": "12,857,567 views",
+      "views": 12861867,
+      "view_text": "12,861,867 views",
       "channel": "Kurzgesagt \u2013 In a Nutshell",
       "published_ago": "2y ago",
       "url": "https://www.youtube.com/shorts/isdLel273rQ",
@@ -65,8 +65,8 @@
     {
       "video_id": "MCf4zwOfRas",
       "title": "The Unspeakable Horrors of the Deep Sea (ft. LindsayNikole)",
-      "views": 10502997,
-      "view_text": "10,502,997 views",
+      "views": 10503893,
+      "view_text": "10,503,893 views",
       "channel": "Casual Geographic",
       "published_ago": "3y ago",
       "url": "https://www.youtube.com/shorts/MCf4zwOfRas",
@@ -75,8 +75,8 @@
     {
       "video_id": "ufSDOHKIjVU",
       "title": "5 Ancient Mysteries We Still Haven't Solved",
-      "views": 9180557,
-      "view_text": "9,180,557 views",
+      "views": 9180711,
+      "view_text": "9,180,711 views",
       "channel": "Sideprojects",
       "published_ago": "5y ago",
       "url": "https://www.youtube.com/shorts/ufSDOHKIjVU",
@@ -85,8 +85,8 @@
     {
       "video_id": "JtEfHnbMWIg",
       "title": "The Unsolved Mystery of the Bloop",
-      "views": 9090869,
-      "view_text": "9,090,869 views",
+      "views": 9091180,
+      "view_text": "9,091,180 views",
       "channel": "Concerning Reality",
       "published_ago": "6y ago",
       "url": "https://www.youtube.com/shorts/JtEfHnbMWIg",
@@ -95,8 +95,8 @@
     {
       "video_id": "XayNKY944lY",
       "title": "Solution to the Grandfather Paradox",
-      "views": 8189034,
-      "view_text": "8,189,034 views",
+      "views": 8189088,
+      "view_text": "8,189,088 views",
       "channel": "minutephysics",
       "published_ago": "10y ago",
       "url": "https://www.youtube.com/shorts/XayNKY944lY",
@@ -105,8 +105,8 @@
     {
       "video_id": "LinWJsangs4",
       "title": "Earth Survived 4.5 Billion Years of Disasters. Here's How.",
-      "views": 7629083,
-      "view_text": "7,629,083 views",
+      "views": 7629509,
+      "view_text": "7,629,509 views",
       "channel": "What If",
       "published_ago": "3y ago",
       "url": "https://www.youtube.com/shorts/LinWJsangs4",
@@ -115,8 +115,8 @@
     {
       "video_id": "eA0cksB4ztc",
       "title": "Mystery Ocean Creature Caught on GoPro While Kayak Fishing and still Unidentified!",
-      "views": 7122117,
-      "view_text": "7,122,117 views",
+      "views": 7131562,
+      "view_text": "7,131,562 views",
       "channel": "The Fishing Doctors Adventures",
       "published_ago": "13y ago",
       "url": "https://www.youtube.com/shorts/eA0cksB4ztc",
@@ -125,18 +125,18 @@
     {
       "video_id": "FkQWpQd9Zdo",
       "title": "27 Facts That Will Make You Question Your Existence",
-      "views": 6417624,
-      "view_text": "6,417,624 views",
+      "views": 6418269,
+      "view_text": "6,418,269 views",
       "channel": "BuzzFeedVideo",
       "published_ago": "8y ago",
       "url": "https://www.youtube.com/shorts/FkQWpQd9Zdo",
-      "search_niche": "shorts terrifying earth facts"
+      "search_niche": "shorts science facts mind blowing"
     },
     {
       "video_id": "U5GdEk3kOfg",
       "title": "The Most Terrifying Things in Our Universe",
-      "views": 6242153,
-      "view_text": "6,242,153 views",
+      "views": 6247205,
+      "view_text": "6,247,205 views",
       "channel": "Good Enough",
       "published_ago": "2y ago",
       "url": "https://www.youtube.com/shorts/U5GdEk3kOfg",
@@ -145,8 +145,8 @@
     {
       "video_id": "PflRUUL4018",
       "title": "TOP 5 UNSOLVED MYSTERIES OF 2022 | The UnXplained | History",
-      "views": 5926915,
-      "view_text": "5,926,915 views",
+      "views": 5927127,
+      "view_text": "5,927,127 views",
       "channel": "HISTORY",
       "published_ago": "3y ago",
       "url": "https://www.youtube.com/shorts/PflRUUL4018",
@@ -155,28 +155,28 @@
     {
       "video_id": "h8GqaAp3cGs",
       "title": "Einstein's twin paradox explained - Amber Stuver",
-      "views": 5925168,
-      "view_text": "5,925,168 views",
+      "views": 5925398,
+      "view_text": "5,925,398 views",
       "channel": "TED-Ed",
       "published_ago": "7y ago",
       "url": "https://www.youtube.com/shorts/h8GqaAp3cGs",
       "search_niche": "shorts space paradoxes"
     },
     {
-      "video_id": "fGV-lLOPbpU",
-      "title": "Mind-Blowing Facts About Space",
-      "views": 5191304,
-      "view_text": "5,191,304 views",
-      "channel": "BE AMAZED",
-      "published_ago": "5y ago",
-      "url": "https://www.youtube.com/shorts/fGV-lLOPbpU",
-      "search_niche": "shorts science facts mind blowing"
+      "video_id": "9wTSaVOVAGo",
+      "title": "6 Most Disturbing Mysterious Locations",
+      "views": 5366233,
+      "view_text": "5,366,233 views",
+      "channel": "Chilling Scares",
+      "published_ago": "2y ago",
+      "url": "https://www.youtube.com/shorts/9wTSaVOVAGo",
+      "search_niche": "shorts terrifying earth facts"
     },
     {
       "video_id": "NbNPBcUgDTs",
       "title": "Brian Cox Explains The Fermi Paradox",
-      "views": 4319504,
-      "view_text": "4,319,504 views",
+      "views": 4320971,
+      "view_text": "4,320,971 views",
       "channel": "Science Time",
       "published_ago": "1y ago",
       "url": "https://www.youtube.com/shorts/NbNPBcUgDTs",
@@ -185,28 +185,18 @@
     {
       "video_id": "dSgP3J4fD6U",
       "title": "15 Minutes of ACTUALLY Unbelievable Space Facts",
-      "views": 3361994,
-      "view_text": "3,361,994 views",
+      "views": 3362948,
+      "view_text": "3,362,948 views",
       "channel": "AstroKobi",
       "published_ago": "2y ago",
       "url": "https://www.youtube.com/shorts/dSgP3J4fD6U",
-      "search_niche": "shorts terrifying earth facts"
-    },
-    {
-      "video_id": "8FxTgaHnbXE",
-      "title": "50 Science Facts that Will Shock You",
-      "views": 3291522,
-      "view_text": "3,291,522 views",
-      "channel": "Sideprojects",
-      "published_ago": "2y ago",
-      "url": "https://www.youtube.com/shorts/8FxTgaHnbXE",
       "search_niche": "shorts science facts mind blowing"
     },
     {
       "video_id": "PMFE_I6xseA",
       "title": "Saturn Is The Scariest Planet In Our Solar System",
-      "views": 2749132,
-      "view_text": "2,749,132 views",
+      "views": 2766821,
+      "view_text": "2,766,821 views",
       "channel": "The Space Race",
       "published_ago": "9mo ago",
       "url": "https://www.youtube.com/shorts/PMFE_I6xseA",
@@ -215,147 +205,157 @@
     {
       "video_id": "6P3s7YRiBvA",
       "title": "Terrifying versions of Earth that actually Existed",
-      "views": 2668413,
-      "view_text": "2,668,413 views",
+      "views": 2676605,
+      "view_text": "2,676,605 views",
       "channel": "Captain Cipher",
-      "published_ago": "4mo ago",
+      "published_ago": "5mo ago",
       "url": "https://www.youtube.com/shorts/6P3s7YRiBvA",
       "search_niche": "shorts terrifying earth facts"
     },
     {
       "video_id": "_JhNGvTKNU4",
       "title": "Space is Terrifying",
-      "views": 2667055,
-      "view_text": "2,667,055 views",
+      "views": 2668005,
+      "view_text": "2,668,005 views",
       "channel": "Crescendex",
       "published_ago": "3y ago",
       "url": "https://www.youtube.com/shorts/_JhNGvTKNU4",
       "search_niche": "shorts terrifying earth facts"
     },
     {
-      "video_id": "FIulHC8K1Zw",
-      "title": "3 Hours Of Mind-Blowing Space Facts To Fall Asleep To",
-      "views": 2569489,
-      "view_text": "2,569,489 views",
-      "channel": "Naked Science",
-      "published_ago": "2y ago",
-      "url": "https://www.youtube.com/shorts/FIulHC8K1Zw",
-      "search_niche": "shorts science facts mind blowing"
+      "video_id": "0iJZ_QGMLD0",
+      "title": "Complete Solution To The Twins Paradox",
+      "views": 2263736,
+      "view_text": "2,263,736 views",
+      "channel": "minutephysics",
+      "published_ago": "10y ago",
+      "url": "https://www.youtube.com/shorts/0iJZ_QGMLD0",
+      "search_niche": "shorts space paradoxes"
     },
     {
-      "video_id": "Nszho9pq57w",
-      "title": "The Most Terrifying Predictions For The End Of Earth",
-      "views": 2433937,
-      "view_text": "2,433,937 views",
-      "channel": "Progress - Science Documentaries",
-      "published_ago": "1y ago",
-      "url": "https://www.youtube.com/shorts/Nszho9pq57w",
-      "search_niche": "shorts terrifying earth facts"
+      "video_id": "aGCUV6rH99U",
+      "title": "The Ancient Mysteries of the Anunnaki",
+      "views": 2094518,
+      "view_text": "2,094,518 views",
+      "channel": "JRE Clips",
+      "published_ago": "2y ago",
+      "url": "https://www.youtube.com/shorts/aGCUV6rH99U",
+      "search_niche": "shorts ancient history mysteries"
+    },
+    {
+      "video_id": "HnjhhJXzJYc",
+      "title": "101 Amazing Mind Blowing Facts You didn't know! | Part 1 |",
+      "views": 2079980,
+      "view_text": "2,079,980 views",
+      "channel": "101 Amazing Facts and 9 more",
+      "published_ago": "2y ago",
+      "url": "https://www.youtube.com/shorts/HnjhhJXzJYc",
+      "search_niche": "shorts science facts mind blowing"
     }
   ],
   "curated_intercept_pool": [
     {
-      "proven_title": "The Banach\u2013Tarski Paradox",
-      "views": 49227029,
-      "view_text": "49,227,029 views",
-      "url": "https://www.youtube.com/shorts/s86-Z-CbaHA",
-      "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
-    },
-    {
       "proven_title": "The Fermi Paradox \u2014 Where Are All The Aliens? (1/2)",
-      "views": 35573163,
-      "view_text": "35,573,163 views",
+      "views": 35574450,
+      "view_text": "35,574,450 views",
       "url": "https://www.youtube.com/shorts/sNhhvQGsMEc",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
+      "proven_title": "33 AMAZING SCIENCE EXPERIMENTS! Compilation | Best of the Year",
+      "views": 33919483,
+      "view_text": "33,919,483 views",
+      "url": "https://www.youtube.com/shorts/pVDqiYIxvdA",
+      "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
+    },
+    {
       "proven_title": "What\u2019s Hiding at the Most Solitary Place on Earth? The Deep Sea",
-      "views": 25862860,
-      "view_text": "25,862,860 views",
+      "views": 25864389,
+      "view_text": "25,864,389 views",
       "url": "https://www.youtube.com/shorts/PaErPyEnDvk",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "10 Scary Yet Beautiful Facts About Space & Us",
-      "views": 23155726,
-      "view_text": "23,155,726 views",
+      "views": 23155742,
+      "view_text": "23,155,742 views",
       "url": "https://www.youtube.com/shorts/Xyz0NpURbGY",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "Why Deep Sea Creatures Get Creepier the Deeper You Go",
-      "views": 17356790,
-      "view_text": "17,356,790 views",
+      "views": 17358609,
+      "view_text": "17,358,609 views",
       "url": "https://www.youtube.com/shorts/mzeN0BXR4e0",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "The Paradox of an Infinite Universe",
-      "views": 12857567,
-      "view_text": "12,857,567 views",
+      "views": 12861867,
+      "view_text": "12,861,867 views",
       "url": "https://www.youtube.com/shorts/isdLel273rQ",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "The Unspeakable Horrors of the Deep Sea (ft. LindsayNikole)",
-      "views": 10502997,
-      "view_text": "10,502,997 views",
+      "views": 10503893,
+      "view_text": "10,503,893 views",
       "url": "https://www.youtube.com/shorts/MCf4zwOfRas",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "5 Ancient Mysteries We Still Haven't Solved",
-      "views": 9180557,
-      "view_text": "9,180,557 views",
+      "views": 9180711,
+      "view_text": "9,180,711 views",
       "url": "https://www.youtube.com/shorts/ufSDOHKIjVU",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "The Unsolved Mystery of the Bloop",
-      "views": 9090869,
-      "view_text": "9,090,869 views",
+      "views": 9091180,
+      "view_text": "9,091,180 views",
       "url": "https://www.youtube.com/shorts/JtEfHnbMWIg",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "Solution to the Grandfather Paradox",
-      "views": 8189034,
-      "view_text": "8,189,034 views",
+      "views": 8189088,
+      "view_text": "8,189,088 views",
       "url": "https://www.youtube.com/shorts/XayNKY944lY",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "Earth Survived 4.5 Billion Years of Disasters. Here's How.",
-      "views": 7629083,
-      "view_text": "7,629,083 views",
+      "views": 7629509,
+      "view_text": "7,629,509 views",
       "url": "https://www.youtube.com/shorts/LinWJsangs4",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "Mystery Ocean Creature Caught on GoPro While Kayak Fishing and still Unidentified!",
-      "views": 7122117,
-      "view_text": "7,122,117 views",
+      "views": 7131562,
+      "view_text": "7,131,562 views",
       "url": "https://www.youtube.com/shorts/eA0cksB4ztc",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "27 Facts That Will Make You Question Your Existence",
-      "views": 6417624,
-      "view_text": "6,417,624 views",
+      "views": 6418269,
+      "view_text": "6,418,269 views",
       "url": "https://www.youtube.com/shorts/FkQWpQd9Zdo",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "The Most Terrifying Things in Our Universe",
-      "views": 6242153,
-      "view_text": "6,242,153 views",
+      "views": 6247205,
+      "view_text": "6,247,205 views",
       "url": "https://www.youtube.com/shorts/U5GdEk3kOfg",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     },
     {
       "proven_title": "TOP 5 UNSOLVED MYSTERIES OF 2022 | The UnXplained | History",
-      "views": 5926915,
-      "view_text": "5,926,915 views",
+      "views": 5927127,
+      "view_text": "5,927,127 views",
       "url": "https://www.youtube.com/shorts/PflRUUL4018",
       "intercept_angle": "Create an original, fact-checked Curious Byte 3D CGI edition elevating this core phenomenon."
     }

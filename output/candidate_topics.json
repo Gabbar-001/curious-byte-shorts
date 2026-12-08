@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:44:00.665062",
+  "updated_at": "2026-12-08T17:52:20.517552",
   "total_candidates": 90,
   "candidates": [
     {
@@ -96,6 +96,13 @@
     {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
+      "topic": "Black hole signal is real but not from the 'point of no return,' study suggests",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-black-hole-real.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
       "topic": "Gaia unveils 2-billion-star map of our galaxy and beyond",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
@@ -113,20 +120,6 @@
       "topic": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Gaia catalog adds stars, exoplanets and black holes",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
     },
     {
       "source": "ScienceDaily",
@@ -421,6 +414,13 @@
       "topic": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm"
     }
   ]
 }

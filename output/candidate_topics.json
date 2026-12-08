@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:53:06.476714",
+  "updated_at": "2026-12-08T07:44:00.665062",
   "total_candidates": 90,
   "candidates": [
     {
@@ -127,13 +127,6 @@
       "topic": "Gaia catalog adds stars, exoplanets and black holes",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"
     },
     {
       "source": "ScienceDaily",
@@ -421,6 +414,13 @@
       "topic": "Ice at Mars\u2019 north pole is far cleaner than scientists thought",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
     }
   ]
 }

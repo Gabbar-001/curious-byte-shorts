@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:08:24.248703",
+  "updated_at": "2026-12-09T17:52:50.231857",
   "total_candidates": 90,
   "candidates": [
     {
@@ -87,18 +87,18 @@
       "source_url": "https://phys.org/news/2026-12-black-hole-real.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Man starts seeing his cat\u2019s eyes on human faces after brain surgery",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The universe\u2019s ghostliest particles expose a hidden limit of quantum physics",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
     },
     {
       "source": "ScienceDaily",
@@ -120,6 +120,13 @@
       "topic": "Four tiny molecular changes reveal a new way to rewire living cells",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
     },
     {
       "source": "ScienceDaily",
@@ -414,13 +421,6 @@
       "topic": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
     }
   ]
 }

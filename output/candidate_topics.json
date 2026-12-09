@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-08T17:52:20.517552",
+  "updated_at": "2026-12-09T05:08:24.248703",
   "total_candidates": 90,
   "candidates": [
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Hundreds of black holes are revealing secrets of the universe",
-      "viral_potential_score": 72,
-      "source_url": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover how to destroy nearly indestructible \u201cforever chemicals\u201d",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm"
     },
     {
       "source": "ScienceDaily",
@@ -66,32 +73,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Black hole collisions may obey a surprisingly simple law of nature",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The narwhal\u2019s legendary \u201cunicorn horn\u201d holds a remarkable engineering secret",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm"
+      "source_url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html"
     },
     {
       "source": "Phys.org Space",
@@ -115,11 +101,32 @@
       "source_url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Saturn\u2019s icy moon may be making alien life easier to find",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Popular sweeteners may have hidden effects that last for generations",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm"
     },
     {
       "source": "ScienceDaily",
@@ -145,6 +152,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Your brain has a hidden filter that helps decide which memories to keep",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
@@ -155,6 +169,20 @@
       "topic": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover the body\u2019s hidden \u201coff switch\u201d for inflammation",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm"
     },
     {
       "source": "ScienceDaily",
@@ -393,34 +421,6 @@
       "topic": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Why damaged nerves struggle to heal may come down to a single protein",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Ice at Mars\u2019 north pole is far cleaner than scientists thought",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm"
     }
   ]
 }

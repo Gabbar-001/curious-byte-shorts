@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:52:23.650854",
+  "updated_at": "2026-12-09T05:08:26.583178",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -962,6 +962,23 @@
         "The 'Rain Shadow' Gaslight: Why your weather app is legally right but practically lying the second you drive from the drenched Kerala border into the bone-dry Karnataka plains.",
         "The 'Cricket Powerplay' Con: Why T20 fielding restrictions are actually a mathematical heist against bowlers that the ICC refuses to acknowledge.",
         "The 'Hypnic Jerk' Glitch: Why your brain thinks you\u2019re falling to your death the second you drift off to sleep, and why it forces a full-body reboot."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-09T05:08:26.582799",
+      "date": "2026-12-09",
+      "ai_executive_summary": "We are accelerating our 'Simulation Glitch' narrative to turn mundane physiological and regional frustrations into high-friction social currency. By framing daily annoyances as 'design flaws' in reality, we convert passive viewers into active commenters defending their experiences.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Western Ghats Wall': Why your weather app isn't lying when it says it's pouring in Kerala but sunny in Karnataka; geography is literally stealing the rain.",
+        "The 'Illegal' Cricket Stumping: Why keepers have been breaking the law for decades by catching the ball in front of the stumps, and why the umpire is 'ignoring' it.",
+        "The 'Doorway Effect': Why you walk into a room and immediately forget why you're there\u2014your brain is literally clearing its RAM cache to save space."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

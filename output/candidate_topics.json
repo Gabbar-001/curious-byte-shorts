@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:46:06.328751",
+  "updated_at": "2026-12-10T17:52:42.368023",
   "total_candidates": 90,
   "candidates": [
     {
@@ -75,6 +75,13 @@
     {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
+      "topic": "A lensed little red dot reveals a black hole wrapped in layers of gas",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
       "topic": "Chandra confirms record-breaking black hole pair",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
@@ -92,13 +99,6 @@
       "topic": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Black hole signal is real but not from the 'point of no return,' study suggests",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-black-hole-real.html"
     },
     {
       "source": "ScienceDaily",

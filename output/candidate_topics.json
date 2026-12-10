@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:52:50.231857",
+  "updated_at": "2026-12-10T08:46:06.328751",
   "total_candidates": 90,
   "candidates": [
     {
@@ -75,6 +75,20 @@
     {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
+      "topic": "Chandra confirms record-breaking black hole pair",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Radio telescopes catch plasma clumps colliding in a black hole jet",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
       "topic": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html"
@@ -85,6 +99,13 @@
       "topic": "Black hole signal is real but not from the 'point of no return,' study suggests",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-black-hole-real.html"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
     },
     {
       "source": "ScienceDaily",
@@ -103,9 +124,30 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Meat-eating dinosaurs may have eaten very differently than we thought",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Saturn\u2019s icy moon may be making alien life easier to find",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "James Webb reveals the surprisingly rocky past of giant gas planets",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
     },
     {
       "source": "ScienceDaily",
@@ -379,48 +421,6 @@
       "topic": "LSD and psilocybin leave surprisingly different marks on the brain",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Lab-grown human embryo models have a surprising problem",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover a microscopic \u201cdragon ball\u201d inside a mysterious deep-sea creature",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
     }
   ]
 }

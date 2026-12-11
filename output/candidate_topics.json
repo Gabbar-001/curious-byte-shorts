@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-10T17:52:42.368023",
+  "updated_at": "2026-12-11T11:27:34.068666",
   "total_candidates": 90,
   "candidates": [
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+    },
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
@@ -66,11 +73,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Earth\u2019s tectonic engine may have switched on 2.5 billion years ago",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Newly discovered giant radio bubbles shed light on origin of odd radio circles",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+      "source_url": "https://phys.org/news/2026-12-newly-giant-radio-odd-circles.html"
     },
     {
       "source": "Phys.org Space",
@@ -94,11 +101,39 @@
       "source_url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Our obsession with perfect sleep may be what\u2019s keeping us awake",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Astronomers discover the first known \u201cdisappearing planet\u201d",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A popular superfood could help fight vitamin B12 deficiency",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
     },
     {
       "source": "ScienceDaily",
@@ -386,41 +421,6 @@
       "topic": "NASA\u2019s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA captures a restless Russian volcano rising above a sea of clouds",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
     }
   ]
 }

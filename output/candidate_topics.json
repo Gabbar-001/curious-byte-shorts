@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:52:23.912495",
+  "updated_at": "2026-12-12T11:28:00.589406",
   "total_candidates": 90,
   "candidates": [
     {
@@ -66,11 +66,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Ancient skulls challenge decades of thinking about human evolution",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+      "source_url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html"
     },
     {
       "source": "Phys.org Space",
@@ -87,18 +87,25 @@
       "source_url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Chandra confirms record-breaking black hole pair",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Radio telescopes catch plasma clumps colliding in a black hole jet",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The year\u2019s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Cannabis may be ruining your sleep without you even realizing it",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
     },
     {
       "source": "ScienceDaily",
@@ -106,6 +113,13 @@
       "topic": "NASA\u2019s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "AI beats humans at creative writing but has one surprising weakness",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
     },
     {
       "source": "ScienceDaily",
@@ -407,20 +421,6 @@
       "topic": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Galileo may have built a remarkable telescope that history forgot",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
     }
   ]
 }

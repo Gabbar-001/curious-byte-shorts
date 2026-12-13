@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:52:23.482022",
+  "updated_at": "2026-12-13T10:06:47.701464",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1098,6 +1098,23 @@
         "The 'Rain Shadow' Gaslight: Why driving from Kerala to Karnataka makes your weather app look broken\u2014geography is literally stealing the rain.",
         "The 'Advantage Rule' Trap: Why football referees are actually deciding matches based on 'vibes' rather than the written law.",
         "The 'Doorway Effect': Why you walk into a room and forget your task\u2014your brain is just clearing its RAM to save battery."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-13T10:06:47.701330",
+      "date": "2026-12-13",
+      "ai_executive_summary": "We are doubling down on high-relatability content that triggers immediate self-recognition, abandoning abstract science to force viewer retention through shared human experience and regional friction.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Weather Gaslight': Why driving across the Western Ghats from Kerala to Karnataka changes your life instantly\u2014geography is literally deleting the rain on one side.",
+        "The 'Handball' Hypocrisy: Why football refs interpret the exact same handball differently every week and why the 'natural silhouette' rule is a total lie.",
+        "The 'Voice Cringe' Glitch: Why your own recorded voice makes you want to crawl into a hole\u2014it's a biological hardware error, not a personality flaw."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-14T17:52:15.138204",
+  "updated_at": "2026-12-15T15:39:41.359548",
   "total_candidates": 90,
   "candidates": [
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Bizarre \u201cfire amoeba\u201d thrives at temperatures once thought impossible for complex life",
+      "viral_potential_score": 72,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
@@ -12,9 +19,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
     },
     {
       "source": "ScienceDaily",
@@ -80,11 +101,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Stepping stone to amino acids discovered on Titan",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+      "source_url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html"
     },
     {
       "source": "Phys.org Space",
@@ -101,18 +122,25 @@
       "source_url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Newly discovered giant radio bubbles shed light on origin of odd radio circles",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-newly-giant-radio-odd-circles.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "A lensed little red dot reveals a black hole wrapped in layers of gas",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A planet up to twice Earth\u2019s mass may be hiding beyond Neptune",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Diamonds aren\u2019t forever at eight times the speed of sound",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
     },
     {
       "source": "ScienceDaily",
@@ -127,6 +155,13 @@
       "topic": "Creatine may help build muscle and strength even without exercise",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
     },
     {
       "source": "ScienceDaily",
@@ -148,6 +183,20 @@
       "topic": "NASA\u2019s Roman Space Telescope captures a dazzling sea of 10 million stars",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "One of the biggest assumptions about dark matter may be wrong",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists uncover a surprising reason why some children struggle with math",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm"
     },
     {
       "source": "ScienceDaily",
@@ -372,55 +421,6 @@
       "topic": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover fish from the 1800s still swimming in an American river",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Archaeologists discover 40,000-year-old masterpieces named \u201cfind of the year\u201d",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "New cancer drug shrinks tumors by targeting a once \u201cundruggable\u201d mutation",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The same physics that holds matter together could be driving the universe apart",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:39:41.359548",
+  "updated_at": "2026-12-16T11:30:37.628555",
   "total_candidates": 90,
   "candidates": [
     {
@@ -8,6 +8,13 @@
       "topic": "Bizarre \u201cfire amoeba\u201d thrives at temperatures once thought impossible for complex life",
       "viral_potential_score": 72,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "viral_potential_score": 72,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
     },
     {
       "source": "ScienceDaily",
@@ -43,6 +50,13 @@
       "topic": "NASA\u2019s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover the brain\u2019s secret weapon against cancer",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
     },
     {
       "source": "ScienceDaily",
@@ -87,18 +101,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A natural antibiotic disarms a deadly fungus without killing it",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "A massive galaxy cluster discovered in the early universe sets a new distance record",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "An extinct human species survived where scientists thought it couldn\u2019t",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
+      "source_url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html"
     },
     {
       "source": "Phys.org Space",
@@ -124,9 +131,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Simple amino acid supplement dramatically reduces Alzheimer\u2019s damage in mice",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
     },
     {
       "source": "ScienceDaily",
@@ -159,6 +180,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Earth\u2019s oldest crystals are rewriting our planet\u2019s origin story",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
@@ -173,9 +201,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Roman Space Telescope \u201cturns off\u201d a star in stunning technological breakthrough",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
     },
     {
       "source": "ScienceDaily",
@@ -379,48 +421,6 @@
       "topic": "Your brain has a hidden filter that helps decide which memories to keep",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover the body\u2019s hidden \u201coff switch\u201d for inflammation",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
     }
   ]
 }

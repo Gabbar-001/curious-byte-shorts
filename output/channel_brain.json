@@ -1,33 +1,26 @@
 {
-  "last_updated": "2026-12-16T12:22:45.523328+00:00",
+  "last_updated": "2026-12-16T21:10:59.387516+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 14274,
+  "total_channel_views": 12886,
   "median_views": 4,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 14274,
-      "avg_views_per_video": 20.8,
+      "total_views": 12886,
+      "avg_views_per_video": 18.8,
       "avg_velocity_per_hour": 0.02,
-      "raw_performance_score": 15.0,
+      "raw_performance_score": 13.6,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 20.8,
-      "win_rate_pct": 43.1
+      "avg_views": 18.8,
+      "win_rate_pct": 42.9
     }
   },
   "breakout_hits": [
-    {
-      "title": "The Town That Has Been Burning For 60 Years #Shorts",
-      "topic": "The Town That Has Been Burning For 60 Years #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 1370,
-      "hook": ""
-    },
     {
       "title": "Nature's Immortal Secret #Shorts",
       "topic": "Nature's Immortal Secret #Shorts",
@@ -55,18 +48,19 @@
       "pillar": "General Science & Curiosities",
       "views": 631,
       "hook": ""
+    },
+    {
+      "title": "The Stone Chamber That Triggers Your Brain #Shorts",
+      "topic": "The Stone Chamber That Triggers Your Brain #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 548,
+      "hook": ""
     }
   ],
   "underperforming_patterns": [
     {
       "title": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "topic": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
-      "title": "Why Kohli vs. Sachin is a Statistical Hallucination #Shorts",
-      "topic": "Why Kohli vs. Sachin is a Statistical Hallucination #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },
@@ -83,6 +77,12 @@
       "views": 0
     },
     {
+      "title": "Why China Crushes Olympics But Fails at Football? #Shorts",
+      "topic": "Why China Crushes Olympics But Fails at Football? #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
       "title": "The Ronaldo vs Messi Goal Myth You Believe! #Shorts",
       "topic": "The Ronaldo vs Messi Goal Myth You Believe! #Shorts",
       "pillar": "General Science & Curiosities",
@@ -90,15 +90,6 @@
     }
   ],
   "spin_off_recommendations": [
-    {
-      "parent_title": "The Town That Has Been Burning For 60 Years #Shorts",
-      "parent_views": 1370,
-      "suggested_sequels": [
-        "Part 2: What happened next with The Town That Has Been Burning For 60 Years #Shorts",
-        "The Secret Science Behind The Town That Has Been Burning For 60 Years #Shorts",
-        "3 Things Everyone Missed About The Town That Has Been Burning For 60 Years #Shorts"
-      ]
-    },
     {
       "parent_title": "Nature's Immortal Secret #Shorts",
       "parent_views": 1192,
@@ -116,7 +107,16 @@
         "The Secret Science Behind The Secret Frequency of the Hypogeum #Shorts",
         "3 Things Everyone Missed About The Secret Frequency of the Hypogeum #Shorts"
       ]
+    },
+    {
+      "parent_title": "The Invisible Monster Pulling Our Galaxy #Shorts",
+      "parent_views": 696,
+      "suggested_sequels": [
+        "Part 2: What happened next with The Invisible Monster Pulling Our Galaxy #Shorts",
+        "The Secret Science Behind The Invisible Monster Pulling Our Galaxy #Shorts",
+        "3 Things Everyone Missed About The Invisible Monster Pulling Our Galaxy #Shorts"
+      ]
     }
   ],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Town That Has Been Burning For 60 Years #Shorts' (1370 views) / 'Nature's Immortal Secret #Shorts' (1192 views) / 'The Secret Frequency of the Hypogeum #Shorts' (949 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why You Forget Everything As Soon As You Walk In A Room #Shorts', 'Why Kohli vs. Sachin is a Statistical Hallucination #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'Nature's Immortal Secret #Shorts' (1192 views) / 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why You Forget Everything As Soon As You Walk In A Room #Shorts', 'Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

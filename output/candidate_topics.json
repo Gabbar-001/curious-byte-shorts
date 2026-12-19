@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-18T17:52:18.383871",
+  "updated_at": "2026-12-19T17:52:15.793491",
   "total_candidates": 90,
   "candidates": [
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "viral_potential_score": 72,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
@@ -47,9 +54,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "One of earth\u2019s toughest creatures could survive on Mars for over 1,000 years",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "A deadly toxin has exposed bacteria\u2019s hidden Achilles\u2019 heel",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Ancient Romans may have loved this mysterious plant into extinction",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm"
     },
     {
       "source": "ScienceDaily",
@@ -129,11 +150,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover how to destroy nearly indestructible \u201cforever chemicals\u201d",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Ancient galaxy offers clues to how the universe's first stars formed",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+      "source_url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html"
     },
     {
       "source": "Phys.org Space",
@@ -164,20 +185,6 @@
       "source_url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "A massive galaxy cluster discovered in the early universe sets a new distance record",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Stepping stone to amino acids discovered on Titan",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html"
-    },
-    {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
@@ -197,6 +204,27 @@
       "topic": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "This australian frog has a hidden color-shifting superpower",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a hidden threat to the Arctic\u2019s elusive narwhals",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
     },
     {
       "source": "ScienceDaily",
@@ -222,6 +250,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "How prehistoric poop may have changed life on Earth forever",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "NASA\u2019s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm"
@@ -236,9 +271,23 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Your voice may reveal how fast your brain and body are aging",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Diamonds aren\u2019t forever at eight times the speed of sound",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
     },
     {
       "source": "ScienceDaily",
@@ -341,6 +390,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Cannabis may be ruining your sleep without you even realizing it",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
@@ -365,62 +421,6 @@
       "topic": "Our obsession with perfect sleep may be what\u2019s keeping us awake",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Venus\u2019 scorching surface may be hiding evidence of a lost watery world",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Astronomers discover the first known \u201cdisappearing planet\u201d",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A popular superfood could help fight vitamin B12 deficiency",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Global fossil fuel emissions are finally falling, but there\u2019s a catch",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Man starts seeing his cat\u2019s eyes on human faces after brain surgery",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The universe\u2019s ghostliest particles expose a hidden limit of quantum physics",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
     }
   ]
 }

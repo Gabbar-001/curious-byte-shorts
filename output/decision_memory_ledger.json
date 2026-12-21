@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:52:11.387892",
+  "updated_at": "2026-12-21T17:52:17.598254",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1302,6 +1302,23 @@
         "The 'iPhone vs. Samsung' Camera Lie: Why your phone is AI-generating half the details in your photos and your 'perfect' selfie is just a software hallucination.",
         "The 'Kohli vs. Sachin' Age Trap: Why comparing their stats is a total math-crime that ignores that cricket pitches are literally getting shorter in life-span due to T20 obsession.",
         "The 'Muscle Twitch' Glitch: Why your leg randomly kicks when you're falling asleep\u2014it's your brain checking if you're actually dying."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-21T17:52:17.598080",
+      "date": "2026-12-21",
+      "ai_executive_summary": "We are pivoting to 'Gaslighting the Viewer's Reality' by positioning their daily physical habits and sports loyalties as fundamental system errors, forcing them to defend their sanity in the comment section.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Theft: Why crossing from Kerala to Karnataka makes your weather app a professional liar\u2014geography is literally deleting your rain and you're the victim.",
+        "The Cricket DRS Conspiracy: Why 'Hawkeye' is just a glorified guessing game and why your favorite player was definitely 'Not Out'\u2014the tech is a hallucination.",
+        "The 'Hypnic Jerk' Glitch: Why your leg kicks when you fall asleep\u2014your brain is literally checking if you're dying because it thinks your heart stopped."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

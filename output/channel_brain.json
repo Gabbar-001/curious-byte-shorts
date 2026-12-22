@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-21T21:09:11.405741+00:00",
+  "last_updated": "2026-12-22T12:22:46.180036+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11674,
+  "total_channel_views": 11719,
   "median_views": 4,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11674,
-      "avg_views_per_video": 17.0,
+      "total_views": 11719,
+      "avg_views_per_video": 17.1,
       "avg_velocity_per_hour": 0.02,
-      "raw_performance_score": 12.3,
+      "raw_performance_score": 12.4,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 17.0,
-      "win_rate_pct": 42.8
+      "avg_views": 17.1,
+      "win_rate_pct": 43.1
     }
   },
   "breakout_hits": [
@@ -71,14 +71,14 @@
       "views": 0
     },
     {
-      "title": "Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts",
-      "topic": "Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts",
+      "title": "Why Kohli vs. Sachin is a Statistical Hallucination #Shorts",
+      "topic": "Why Kohli vs. Sachin is a Statistical Hallucination #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },
     {
-      "title": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
-      "topic": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
+      "title": "Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts",
+      "topic": "Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:39:11.398154",
+  "updated_at": "2026-12-22T17:52:46.171741",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1336,6 +1336,23 @@
         "The 'Rain Shadow' Gaslight: Why driving from Kerala to Karnataka makes your weather app a pathological liar\u2014the Western Ghats are literally deleting your rain and you're being played.",
         "The 'Cricket DRS' Mirage: Why your favorite player wasn't actually 'Out' and why the Hawkeye system is just a glorified 'vibe check' used to rig match momentum.",
         "The 'Phantom Vibration' Syndrome: Why your thigh is hallucinating notifications and your brain is currently running on ancient, buggy 2005 hardware that keeps failing."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-22T17:52:46.171378",
+      "date": "2026-12-22",
+      "ai_executive_summary": "We are pivoting toward 'Biological and Fandom Betrayal' to trigger immediate, defensive engagement by framing the viewer's most trusted daily experiences as systemic hardware failures or rigged competitions.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'iPhone vs Samsung' Color Lie: Why your phone is AI-generating fake details in your photos and your 'perfect' memory is just a software hallucination.",
+        "The Football 'Throw-in' Fraud: Why the rules force you to do something that is physically illegal according to geometry, and why referees are just guessing based on 'vibes'.",
+        "The 'Doorway Amnesia' Glitch: Why walking through a door wipes your memory\u2014your brain is running a bug-ridden OS that needs a mandatory restart every time you enter a room."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

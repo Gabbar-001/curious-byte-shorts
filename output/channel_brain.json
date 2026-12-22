@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-21T12:22:17.605667+00:00",
+  "last_updated": "2026-12-21T21:09:11.405741+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11788,
+  "total_channel_views": 11674,
   "median_views": 4,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11788,
-      "avg_views_per_video": 17.2,
+      "total_views": 11674,
+      "avg_views_per_video": 17.0,
       "avg_velocity_per_hour": 0.02,
-      "raw_performance_score": 12.4,
+      "raw_performance_score": 12.3,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 17.2,
-      "win_rate_pct": 44.1
+      "avg_views": 17.0,
+      "win_rate_pct": 42.8
     }
   },
   "breakout_hits": [
@@ -59,6 +59,12 @@
   ],
   "underperforming_patterns": [
     {
+      "title": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
+      "topic": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
       "title": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "topic": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "pillar": "General Science & Curiosities",
@@ -71,20 +77,14 @@
       "views": 0
     },
     {
+      "title": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
+      "topic": "Why Your Brain Thinks You're Falling While Sleeping #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
       "title": "Why Your Brain Deletes Your Passwords #Shorts",
       "topic": "Why Your Brain Deletes Your Passwords #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
-      "title": "The Ronaldo vs Messi Goal Myth You Believe! #Shorts",
-      "topic": "The Ronaldo vs Messi Goal Myth You Believe! #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
-      "title": "Your Phone Isn't Buzzing, But Your Brain Thinks It Is! #Shorts",
-      "topic": "Your Phone Isn't Buzzing, But Your Brain Thinks It Is! #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     }
@@ -118,5 +118,5 @@
       ]
     }
   ],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why You Forget Everything As Soon As You Walk In A Room #Shorts', 'Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts', 'Why You Forget Everything As Soon As You Walk In A Room #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:52:15.019936",
+  "updated_at": "2026-12-22T02:39:08.570598",
   "total_candidates": 90,
   "candidates": [
     {
@@ -43,6 +43,27 @@
       "topic": "This bizarre snail has been rocking the same hairdo for 99 million years",
       "viral_potential_score": 72,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland\u2019s ice",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
     },
     {
       "source": "ScienceDaily",
@@ -136,18 +157,18 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Astronomers discover a record-breaking pair of supermassive black holes",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "New radio survey reveals distant parts of the universe never seen before",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+      "source_url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Future moon bases could look like ancient pyramids",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+      "source_url": "https://phys.org/news/2026-12-future-moon-bases-ancient-pyramids.html"
     },
     {
       "source": "Phys.org Space",
@@ -178,18 +199,39 @@
       "source_url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "New stellar model makes sense of an 'impossible' galaxy",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a better way to make materials glow in the dark",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a hidden weakness in \u201cforever chemicals\u201d",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
     },
     {
       "source": "ScienceDaily",
@@ -215,6 +257,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Mars may still be capable of supporting life today, scientists say",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "This australian frog has a hidden color-shifting superpower",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
@@ -225,6 +274,13 @@
       "topic": "Scientists discover a hidden threat to the Arctic\u2019s elusive narwhals",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
     },
     {
       "source": "ScienceDaily",
@@ -320,6 +376,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A single volcanic eruption could plunge Earth into centuries of cold",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
@@ -358,69 +421,6 @@
       "topic": "NASA\u2019s Roman Space Telescope \u201cturns off\u201d a star in stunning technological breakthrough",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "One of the biggest assumptions about dark matter may be wrong",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists uncover a surprising reason why some children struggle with math",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "The year\u2019s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Cannabis may be ruining your sleep without you even realizing it",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "AI beats humans at creative writing but has one surprising weakness",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
     }
   ]
 }

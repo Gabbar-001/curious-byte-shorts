@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-22T19:25:58.492702+00:00",
+  "last_updated": "2026-12-23T12:22:24.122450+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11732,
+  "total_channel_views": 11720,
   "median_views": 4,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11732,
+      "total_views": 11720,
       "avg_views_per_video": 17.1,
       "avg_velocity_per_hour": 0.02,
       "raw_performance_score": 12.4,
@@ -17,7 +17,7 @@
     "Shock": {
       "attempts": 687,
       "avg_views": 17.1,
-      "win_rate_pct": 43.4
+      "win_rate_pct": 43.1
     }
   },
   "breakout_hits": [
@@ -59,8 +59,14 @@
   ],
   "underperforming_patterns": [
     {
-      "title": "Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts",
-      "topic": "Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts",
+      "title": "Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts",
+      "topic": "Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
+      "title": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
+      "topic": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     },
@@ -77,14 +83,8 @@
       "views": 0
     },
     {
-      "title": "Why your mouth mimics scissors? #Shorts",
-      "topic": "Why your mouth mimics scissors? #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
-      "title": "Why Your Brain Deletes Your Passwords #Shorts",
-      "topic": "Why Your Brain Deletes Your Passwords #Shorts",
+      "title": "Why China Crushes Olympics But Fails at Football? #Shorts",
+      "topic": "Why China Crushes Olympics But Fails at Football? #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     }
@@ -118,5 +118,5 @@
       ]
     }
   ],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts', 'Why You Forget Everything As Soon As You Walk In A Room #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Secret Frequency of the Hypogeum #Shorts' (949 views) / 'The Invisible Monster Pulling Our Galaxy #Shorts' (696 views) / 'The Universe Could End Before You Finish This Sentence #Shorts' (631 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts', 'Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

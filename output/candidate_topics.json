@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:55:56.234269",
+  "updated_at": "2026-12-23T17:52:21.428702",
   "total_candidates": 90,
   "candidates": [
     {
@@ -176,20 +176,6 @@
       "topic": "Future moon bases could look like ancient pyramids",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-future-moon-bases-ancient-pyramids.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Gravitational wave discoveries reveal black hole mysteries",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Ancient galaxy offers clues to how the universe's first stars formed",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html"
     },
     {
       "source": "ScienceDaily",
@@ -421,6 +407,20 @@
       "topic": "NASA\u2019s Roman Telescope reveals the orion nebula bursting with newborn stars",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Roman Space Telescope just captured 300 million stars in a single image",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
     }
   ]
 }

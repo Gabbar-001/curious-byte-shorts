@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:55:58.483955",
+  "updated_at": "2026-12-23T17:52:24.113622",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1370,6 +1370,23 @@
         "The 'Weather Gaslight': Why crossing the Western Ghats from Kerala to Karnataka makes your weather app a professional liar\u2014the mountains are literally stealing your rain and your phone is hiding it.",
         "The Cricket 'Duck' Mystery: Why the 'LBV' (Leg Before Wicket) rule is just a glorified guessing game and why your favorite team was robbed by biased 'Vibe-based' officiating.",
         "The 'Doorway Amnesia' Glitch: Why you forget why you entered a room the moment you cross the threshold\u2014your brain is running a buggy 1.0 operating system that keeps crashing every time you transition."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-23T17:52:24.113473",
+      "date": "2026-12-23",
+      "ai_executive_summary": "We are pivoting to 'Aggressive User Gaslighting' by positioning the viewer's most familiar physical and tech experiences as 'broken' or 'fraudulent' to force an immediate comment-section defense.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'iPhone vs. Samsung' Camera Scam: Why your photos are 80% AI hallucination and your 'perfect' selfies are literally fake news.",
+        "The Football 'Offside' Conspiracy: Why the rule is a subjective disaster that referees only enforce when they feel like it.",
+        "The 'Sleep Twitch' Glitch: Why your body jolts right before you fall asleep\u2014your brain is literally running a 'dying' diagnostic check because it thinks your heart stopped."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

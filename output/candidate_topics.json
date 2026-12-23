@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:52:41.799302",
+  "updated_at": "2026-12-23T00:55:56.234269",
   "total_candidates": 90,
   "candidates": [
     {
@@ -38,11 +38,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
       "viral_potential_score": 72,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+      "source_url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html"
     },
     {
       "source": "ScienceDaily",
@@ -89,6 +89,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Ancient Romans may have loved this mysterious plant into extinction",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm"
@@ -113,6 +120,13 @@
       "topic": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
     },
     {
       "source": "ScienceDaily",
@@ -150,13 +164,6 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
-    },
-    {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
       "topic": "New radio survey reveals distant parts of the universe never seen before",
@@ -185,18 +192,25 @@
       "source_url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "A black hole with a smooth center can still be unstable inside at its inner horizon",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Boosting one protein helps the brain clear its own Alzheimer\u2019s plaques",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
     },
     {
       "source": "ScienceDaily",
@@ -218,6 +232,13 @@
       "topic": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "This bacteria-powered computer gets more powerful as it grows",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
     },
     {
       "source": "ScienceDaily",
@@ -400,27 +421,6 @@
       "topic": "NASA\u2019s Roman Telescope reveals the orion nebula bursting with newborn stars",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Space Telescope just captured 300 million stars in a single image",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Space Telescope \u201cturns off\u201d a star in stunning technological breakthrough",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
     }
   ]
 }

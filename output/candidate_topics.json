@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:52:21.428702",
+  "updated_at": "2026-12-24T00:36:16.128924",
   "total_candidates": 90,
   "candidates": [
     {
@@ -31,18 +31,18 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Bizarre \u201cfire amoeba\u201d thrives at temperatures once thought impossible for complex life",
-      "viral_potential_score": 72,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
-    },
-    {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
       "topic": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
       "viral_potential_score": 72,
       "source_url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A bizarre contagious cancer is spreading from fish to fish",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
       "source": "ScienceDaily",
@@ -68,6 +68,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A star hurtling around a black hole could reveal where Einstein\u2019s theory breaks down",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "146,000-year-old discovery reveals the hidden genius of ancient humans",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
@@ -85,6 +92,13 @@
       "topic": "A deadly toxin has exposed bacteria\u2019s hidden Achilles\u2019 heel",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm"
     },
     {
       "source": "ScienceDaily",
@@ -143,25 +157,11 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
       "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover the brain\u2019s secret weapon against cancer",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Shark-mounted cameras reveal the secret lives of the world\u2019s largest fish",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+      "source_url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html"
     },
     {
       "source": "Phys.org Space",
@@ -218,6 +218,13 @@
       "topic": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
     },
     {
       "source": "ScienceDaily",
@@ -383,6 +390,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "A single volcanic eruption could plunge Earth into centuries of cold",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm"
@@ -407,20 +421,6 @@
       "topic": "NASA\u2019s Roman Telescope reveals the orion nebula bursting with newborn stars",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Space Telescope just captured 300 million stars in a single image",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
     }
   ]
 }

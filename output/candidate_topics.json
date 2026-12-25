@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:52:09.562337",
+  "updated_at": "2026-12-25T00:22:47.615861",
   "total_candidates": 90,
   "candidates": [
     {
@@ -150,13 +150,6 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
-    },
-    {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
       "topic": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
@@ -164,18 +157,11 @@
       "source_url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html"
     },
     {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "New radio survey reveals distant parts of the universe never seen before",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html"
-    },
-    {
-      "source": "Phys.org Space",
-      "pillar": "Space & Universal Paradoxes",
-      "topic": "Future moon bases could look like ancient pyramids",
-      "viral_potential_score": 66,
-      "source_url": "https://phys.org/news/2026-12-future-moon-bases-ancient-pyramids.html"
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Just 5 minutes with AI changed nearly 1 in 3 people\u2019s minds",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
     },
     {
       "source": "ScienceDaily",
@@ -183,6 +169,20 @@
       "topic": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a surprisingly human trait in baboons",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
     },
     {
       "source": "ScienceDaily",
@@ -225,6 +225,13 @@
       "topic": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
     },
     {
       "source": "ScienceDaily",
@@ -414,13 +421,6 @@
       "topic": "A forgotten part of the female body may hold clues to infertility and cancer",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "NASA\u2019s Roman Telescope reveals the orion nebula bursting with newborn stars",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
     }
   ]
 }

@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-24T12:23:23.492905+00:00",
+  "last_updated": "2026-12-24T18:53:20.070555+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11574,
-  "median_views": 4,
+  "total_channel_views": 11402,
+  "median_views": 3,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11574,
-      "avg_views_per_video": 16.8,
+      "total_views": 11402,
+      "avg_views_per_video": 16.6,
       "avg_velocity_per_hour": 0.02,
-      "raw_performance_score": 12.2,
+      "raw_performance_score": 12.0,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 16.8,
-      "win_rate_pct": 41.5
+      "avg_views": 16.6,
+      "win_rate_pct": 47.5
     }
   },
   "breakout_hits": [
@@ -71,6 +71,12 @@
       "views": 0
     },
     {
+      "title": "Why China Can\u2019t Master Football #Shorts",
+      "topic": "Why China Can\u2019t Master Football #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
+    },
+    {
       "title": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
       "topic": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
       "pillar": "General Science & Curiosities",
@@ -79,12 +85,6 @@
     {
       "title": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "topic": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
-      "title": "Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts",
-      "topic": "Why Your Eyes Are Lying To You! \ud83d\udc41\ufe0f\u2728 #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
     }

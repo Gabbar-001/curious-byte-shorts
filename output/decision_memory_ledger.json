@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:23:20.061466",
+  "updated_at": "2026-12-25T17:52:25.813348",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1438,6 +1438,23 @@
         "The 'Kerala Rain Shadow' Lie: Why your weather app hides the fact that the Western Ghats are legally stealing the rain from your neighbor in Karnataka.",
         "The 'Hidden Cricket Rule' Nobody Knows: Why the 'Mankad' dismissal isn't just sportsmanship, it's a legal loophole that refs are terrified to call correctly.",
         "The 'Voice Cringe' Glitch: Why you hate your voice on recordings\u2014it's not because you're shy, it's because your brain's internal audio processor is literally lagging."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-25T17:52:25.813202",
+      "date": "2026-12-25",
+      "ai_executive_summary": "We are pivoting to 'Direct Reality Sabotage' by framing the viewer's most familiar comforts as 'software bugs' or 'rigged systems' to provoke immediate, defensive engagement.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'iPhone vs. Samsung' Night Mode Scam: Why your low-light photos are 90% artificial AI paintings and why you're being gaslit by marketing departments.",
+        "The Cricket 'Timed Out' Rule: Why the most controversial rule in history is actually a loophole designed specifically to ruin intense matches for TV ratings.",
+        "The 'Doorway Amnesia' Glitch: Why your brain deletes your memory the second you walk through a door\u2014it\u2019s not 'forgetting,' it\u2019s a hardware crash caused by your brain's 'Event Horizon' processing bug."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

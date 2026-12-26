@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-25T12:22:25.821776+00:00",
+  "last_updated": "2026-12-25T18:47:26.599985+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 11817,
+  "total_channel_views": 11818,
   "median_views": 4,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 11817,
+      "total_views": 11818,
       "avg_views_per_video": 17.2,
       "avg_velocity_per_hour": 0.02,
       "raw_performance_score": 12.4,

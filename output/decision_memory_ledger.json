@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:52:25.813348",
+  "updated_at": "2026-12-26T00:17:26.591786",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1455,6 +1455,23 @@
         "The 'iPhone vs. Samsung' Night Mode Scam: Why your low-light photos are 90% artificial AI paintings and why you're being gaslit by marketing departments.",
         "The Cricket 'Timed Out' Rule: Why the most controversial rule in history is actually a loophole designed specifically to ruin intense matches for TV ratings.",
         "The 'Doorway Amnesia' Glitch: Why your brain deletes your memory the second you walk through a door\u2014it\u2019s not 'forgetting,' it\u2019s a hardware crash caused by your brain's 'Event Horizon' processing bug."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-26T00:17:26.591592",
+      "date": "2026-12-26",
+      "ai_executive_summary": "We are pivoting to 'Aggressive User Disillusionment' by stripping away the comfort of the viewer's daily habits and tech choices, forcing them to defend their reality in the comments.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The iPhone vs. Samsung Camera Scam: Why your photos are 80% AI hallucination and not 'real' at all.",
+        "The Cricket 'Duck' Fraud: Why the LBW rule is a complete vibe-check and why your favorite team was robbed by biased, unproven technology.",
+        "The 'Doorway Amnesia' Glitch: Your brain isn't 'forgetful'\u2014you\u2019re literally experiencing a BIOS crash because your brain treats rooms like folders."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

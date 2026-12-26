@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:52:16.447824",
+  "updated_at": "2026-12-26T00:17:24.490014",
   "total_candidates": 90,
   "candidates": [
     {
@@ -103,6 +103,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "NASA\u2019s Hubble spots a bizarre galaxy whose center spins sideways",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm"
@@ -148,6 +155,13 @@
       "topic": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+    },
+    {
+      "source": "Phys.org Space",
+      "pillar": "Space & Universal Paradoxes",
+      "topic": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "viral_potential_score": 66,
+      "source_url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
     },
     {
       "source": "Phys.org Space",
@@ -278,6 +292,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Mars may still be capable of supporting life today, scientists say",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
@@ -400,27 +421,6 @@
       "topic": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A single volcanic eruption could plunge Earth into centuries of cold",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A forgotten part of the female body may hold clues to infertility and cancer",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
     }
   ]
 }

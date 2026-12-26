@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:17:26.591786",
+  "updated_at": "2026-12-26T17:52:18.519482",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1472,6 +1472,23 @@
         "The iPhone vs. Samsung Camera Scam: Why your photos are 80% AI hallucination and not 'real' at all.",
         "The Cricket 'Duck' Fraud: Why the LBW rule is a complete vibe-check and why your favorite team was robbed by biased, unproven technology.",
         "The 'Doorway Amnesia' Glitch: Your brain isn't 'forgetful'\u2014you\u2019re literally experiencing a BIOS crash because your brain treats rooms like folders."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-26T17:52:18.519296",
+      "date": "2026-12-26",
+      "ai_executive_summary": "We are pivoting toward 'Relatable Disillusionment' by framing common life experiences and sports preferences as systemic glitches or rigged contests to force defensive engagement. By exposing the 'fake' nature of their daily reality, we turn viewers into active, argumentative participants.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'iPhone vs. Samsung' Zoom Scam: Why your 'crystal clear' moon shot is just the software pasting a pre-rendered sticker over your blurry mess.",
+        "The Cricket 'Dead Ball' Paradox: Why umpires use this 'safety' rule to intentionally kill momentum when your team is finally about to win.",
+        "The 'Cringe Voice' Glitch: You don't hate your voice on recordings because you're shy; your brain is literally being gaslit by your own skull vibrating during speech."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

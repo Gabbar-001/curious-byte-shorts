@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:52:15.362521",
+  "updated_at": "2026-12-27T17:52:14.344794",
   "total_candidates": 90,
   "candidates": [
     {
@@ -89,6 +89,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "James Webb spots a monster black hole from the dawn of time",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "A deadly toxin has exposed bacteria\u2019s hidden Achilles\u2019 heel",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm"
@@ -141,20 +148,6 @@
       "topic": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
     },
     {
       "source": "Phys.org Space",
@@ -211,6 +204,20 @@
       "topic": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "AI may have solved one of math\u2019s greatest mysteries, but no human understands the proof",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
     },
     {
       "source": "ScienceDaily",
@@ -285,6 +292,20 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Arctic sea ice is hiding far more life than scientists expected",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
@@ -330,6 +351,13 @@
       "topic": "How powerful forces near Japan helped rip Baja California away from Mexico",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover a surprising reason why your heart can\u2019t heal itself",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
     },
     {
       "source": "ScienceDaily",
@@ -393,34 +421,6 @@
       "topic": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Time itself may have a tiny flaw that no clock can escape",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Creatine may help build muscle and strength even without exercise",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Earth\u2019s oldest crystals are rewriting our planet\u2019s origin story",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm"
     }
   ]
 }

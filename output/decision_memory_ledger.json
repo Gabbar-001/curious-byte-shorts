@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:52:16.823387",
+  "updated_at": "2026-12-28T17:52:20.250858",
   "history": [
     {
       "timestamp": "2026-11-09T15:40:45.327131",
@@ -1506,6 +1506,23 @@
         "iPhone vs Samsung Battery Health: Why your phone is literally 'lying' to you about capacity to make you buy the new model every 18 months.",
         "The Cricket 'Super Over' Bias: Why the rules are written to favor high-commercial-value teams and why your favorite team was destined to lose the toss.",
         "The 'Phantom Vibration' Syndrome: Your brain is hallucinating because your phone has officially rewired your nervous system to expect notification dings that never happened."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-28T17:52:20.250664",
+      "date": "2026-12-28",
+      "ai_executive_summary": "We are pivoting to 'Reality-Check Provocation,' utilizing high-friction, relatable comparisons that force viewers to defend their personal habits against the 'hard-wired' bugs we expose.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Scam: Why the Western Ghats make Kerala lush while your region in Karnataka or Telangana is basically a government-sanctioned desert.",
+        "The 'Offside' Conspiracy: Why the most hated football rule is actually a psychological trap designed by refs to keep games artificially close.",
+        "The 'Sleep Twitch' Glitch: Why your body thinks you're falling off a cliff every night and 'reboots' your brain with a violent jolt."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

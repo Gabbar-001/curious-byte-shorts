@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:52:14.344794",
+  "updated_at": "2026-12-28T17:52:18.264668",
   "total_candidates": 90,
   "candidates": [
     {
@@ -110,6 +110,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The Moon may be hiding 100 million years of exploding stars",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "NASA\u2019s Hubble spots a bizarre galaxy whose center spins sideways",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
@@ -134,20 +141,6 @@
       "topic": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Ancient cave walls have been hiding human DNA for thousands of years",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
     },
     {
       "source": "Phys.org Space",
@@ -187,6 +180,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "UNESCO warns that a Mediterranean tsunami is inevitable",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
@@ -204,6 +204,13 @@
       "topic": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
     },
     {
       "source": "ScienceDaily",
@@ -341,6 +348,20 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "The mummy\u2019s curse may be real, but it\u2019s not supernatural",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Archaeologists uncover a 3,800-year-old burial mystery on Spain\u2019s coast",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "South Pole Telescope reveals the clearest map yet of the invisible universe",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
@@ -400,27 +421,6 @@
       "topic": "A planet up to twice Earth\u2019s mass may be hiding beyond Neptune",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Your voice may reveal how fast your brain and body are aging",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Diamonds aren\u2019t forever at eight times the speed of sound",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
     }
   ]
 }

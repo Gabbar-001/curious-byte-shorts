@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-28T17:52:20.250858",
+  "updated_at": "2026-12-29T04:06:43.023527",
   "history": [
-    {
-      "timestamp": "2026-11-09T15:40:45.327131",
-      "date": "2026-11-09",
-      "ai_executive_summary": "We are pivoting to a 'High-Stakes Terrors' strategy, capitalizing on the proven audience appetite for deep-sea mysteries and subterranean anomalies that outperformed our space content. By doubling down on the 'Unexplained' aspect of Earth's crust and oceans, we will leverage the same viral triggers currently dominating our top-tier competitors.",
-      "primary_hook_archetype": "Shock Hook",
-      "recommended_topics": [
-        "The 'Bloop' and the massive entities living in the Hadal Zone that sonar can't identify.",
-        "The Mariana Trench 'Warning': Why researchers were told to stop digging.",
-        "Out-of-place artifacts (OOPARTS) that prove ancient civilizations had superior electricity technology."
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 45,
-        "Ancient Wonders & Archaeological Enigmas": 30,
-        "Space & Universal Paradoxes": 15,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-09T15:45:46.086068",
       "date": "2026-11-09",
@@ -1523,6 +1506,23 @@
         "The 'Rain Shadow' Scam: Why the Western Ghats make Kerala lush while your region in Karnataka or Telangana is basically a government-sanctioned desert.",
         "The 'Offside' Conspiracy: Why the most hated football rule is actually a psychological trap designed by refs to keep games artificially close.",
         "The 'Sleep Twitch' Glitch: Why your body thinks you're falling off a cliff every night and 'reboots' your brain with a violent jolt."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-29T04:06:43.023368",
+      "date": "2026-12-29",
+      "ai_executive_summary": "We are pivoting to 'Systemic Irritation' by framing daily life and sports fandom as rigged systems, forcing users to comment out of sheer annoyance or defensive tribalism. This bypasses the need for high-concept science by leveraging the emotional volatility of sports rivalries and personal hardware frustrations.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Kohli vs. Sachin' Statistical Fraud: How we ignore the 'Era Gap' bias to force a comparison that is mathematically impossible.",
+        "The Cricket 'Pitch Curating' Myth: Why international boards secretly rig soil composition to neutralize specific players, and why your favorite team isn't as good as you think.",
+        "The 'Eye-Twitch' Glitch: Your eyelid isn't just tired; your nervous system is literally 'throttling' your vision because of high-stress input overload."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

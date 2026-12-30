@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-30T01:35:08.880854",
+  "updated_at": "2026-12-30T17:52:24.483428",
   "history": [
-    {
-      "timestamp": "2026-11-10T04:06:44.234491",
-      "date": "2026-11-10",
-      "ai_executive_summary": "We are accelerating our 'Deep-Sea Dread' strategy by intensifying the narrative contrast between 'official scientific explanations' and 'terrifying, unexplainable physical evidence' to trigger high-velocity retention. By aligning our visual pacing with the proven 25M+ view competitor archetypes, we will convert passive viewers into active subscribers through high-stakes investigative tension.",
-      "primary_hook_archetype": "High-Stakes Negation",
-      "recommended_topics": [
-        "The 'Hadal Zone' Shadow: Why deep-sea sonar frequently detects massive, moving objects that move against ocean currents.",
-        "The 1997 'Bloop' Revisited: Examining why the sound signature matches zero known marine life but perfectly mimics an 'organic' scream.",
-        "The Piri Reis Map Anomaly: Evidence of a pre-glacial Antarctica mapping that forces us to question modern historical timelines."
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 45,
-        "Ancient Wonders & Archaeological Enigmas": 30,
-        "Space & Universal Paradoxes": 15,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-10T22:07:03.852573",
       "date": "2026-11-10",
@@ -1523,6 +1506,23 @@
         "The 'Rain Shadow' Scam: Why the Western Ghats are stealing your rain and turning your city into a government-neglected dry zone.",
         "The Cricket 'Umpire Call' Conspiracy: Why the rule was invented to save bad officiating rather than ensure fairness.",
         "The 'Doorway Amnesia' Glitch: Why walking through a door wipes your memory like a bad computer system."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:52:24.483375",
+      "date": "2026-12-30",
+      "ai_executive_summary": "We are pivoting to 'Weaponized Relatability' by framing everyday inconveniences as intentional systemic flaws, forcing the viewer to feel like a victim of their environment and tech.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'iPhone vs Android' Camera Scam: Why your photos look 'fake' compared to the other side and how manufacturers artificially sharpen your reality.",
+        "The 'Hidden Ball' Trick in Cricket: Why the rulebook is designed to favor the batter and why your favorite bowler is actually fighting a rigged system.",
+        "The 'Voice Cringe' Glitch: Why your own recorded voice sounds like a stranger's and why your brain is actively 'gaslighting' you every time you speak."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

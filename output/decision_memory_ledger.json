@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-29T17:52:42.403470",
+  "updated_at": "2026-12-30T01:35:08.880854",
   "history": [
-    {
-      "timestamp": "2026-11-09T23:08:34.770821",
-      "date": "2026-11-09",
-      "ai_executive_summary": "We are doubling down on the 'Unexplained Deep' by pairing high-stakes existential dread with a visual focus on the 95% of the ocean left unexplored, directly mirroring the narrative structure of top-tier breakout hits.",
-      "primary_hook_archetype": "High-Stakes Negation",
-      "recommended_topics": [
-        "The Hadal Zone 'Sonar Ghost': Why navy vessels recorded a sound impossible for any known biological entity.",
-        "The Kola Superdeep Borehole: What researchers really found at 12km depth that forced an immediate, permanent closure.",
-        "The Antikythera Mechanism: Why this 2,000-year-old 'computer' shouldn't exist according to historical timelines."
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 45,
-        "Ancient Wonders & Archaeological Enigmas": 30,
-        "Space & Universal Paradoxes": 15,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-10T04:06:44.234491",
       "date": "2026-11-10",
@@ -1529,6 +1512,23 @@
         "Ancient Wonders & Archaeological Enigmas": 30,
         "Space & Universal Paradoxes": 10,
         "Dark Science & Human Body Mysteries": 10
+      }
+    },
+    {
+      "timestamp": "2026-12-30T01:35:08.880659",
+      "date": "2026-12-30",
+      "ai_executive_summary": "We are aggressively abandoning 'Deep Science' to focus on 'Weaponized Relatability,' using high-friction comparisons and body-glitch revelations to force viewers into tribal debates. The strategy is to turn their personal experiences into a 'rigged' reality they must defend in the comments.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Scam: Why the Western Ghats are stealing your rain and turning your city into a government-neglected dry zone.",
+        "The Cricket 'Umpire Call' Conspiracy: Why the rule was invented to save bad officiating rather than ensure fairness.",
+        "The 'Doorway Amnesia' Glitch: Why walking through a door wipes your memory like a bad computer system."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
       }
     }
   ]

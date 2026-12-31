@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:52:22.556296",
+  "updated_at": "2026-12-31T01:10:33.613536",
   "total_candidates": 90,
   "candidates": [
     {
@@ -101,20 +101,6 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A deadly toxin has exposed bacteria\u2019s hidden Achilles\u2019 heel",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm"
-    },
-    {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
       "topic": "How life could survive Mars' harsh conditions",
@@ -141,6 +127,27 @@
       "topic": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
       "viral_potential_score": 66,
       "source_url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Do New Year\u2019s resolutions really work? Scientists have a surprising answer",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Life on Mars could be hiding just millimeters beneath the surface",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists discover how discarded strawberry leaves could help fight Parkinson\u2019s",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
     },
     {
       "source": "ScienceDaily",
@@ -414,13 +421,6 @@
       "topic": "Scientists discover a surprising reason why your heart can\u2019t heal itself",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
     }
   ]
 }

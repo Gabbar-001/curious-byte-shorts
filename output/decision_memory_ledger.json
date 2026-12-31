@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-30T17:52:24.483428",
+  "updated_at": "2026-12-31T01:10:35.810761",
   "history": [
-    {
-      "timestamp": "2026-11-10T22:07:03.852573",
-      "date": "2026-11-10",
-      "ai_executive_summary": "Capitalizing on Deep Ocean & Subterranean Catastrophes surging across YouTube.",
-      "primary_hook_archetype": "Shock Hook",
-      "recommended_topics": [
-        "What Is Hiding At Point Nemo (The Deepest Ocean Abyss)",
-        "The Subterranean Fire Burning For 60 Years (Part 2)",
-        "The Impossible Roman Harbor That Concrete Cured Underwater"
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 50,
-        "Ancient Wonders & Archaeological Enigmas": 30,
-        "Space & Universal Paradoxes": 10,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-10T22:25:13.412809",
       "date": "2026-11-10",
@@ -1523,6 +1506,23 @@
         "The 'iPhone vs Android' Camera Scam: Why your photos look 'fake' compared to the other side and how manufacturers artificially sharpen your reality.",
         "The 'Hidden Ball' Trick in Cricket: Why the rulebook is designed to favor the batter and why your favorite bowler is actually fighting a rigged system.",
         "The 'Voice Cringe' Glitch: Why your own recorded voice sounds like a stranger's and why your brain is actively 'gaslighting' you every time you speak."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-31T01:10:35.810620",
+      "date": "2026-12-31",
+      "ai_executive_summary": "We are doubling down on 'Weaponized Relatability' by framing common physical annoyances and sports biases as intentional design flaws, forcing the viewer to feel like they are being 'gaslit' by their own body or the rulebook.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Rain Shadow' Scam: Why the Western Ghats are legally stealing rain from your region in Karnataka to pamper Kerala, and why your city's drought isn't an accident.",
+        "The 'Offside' Conspiracy: Why football's most hated rule was literally invented to stop teams from being too fast, and why your favorite striker is being nerfed by the refs.",
+        "The 'Phantom Vibration' Glitch: Your brain is so addicted to your phone that it\u2019s hallucinating signals, proving your nervous system is literally 'tethered' to your tech."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

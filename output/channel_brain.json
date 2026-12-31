@@ -1,26 +1,62 @@
 {
-  "last_updated": "2026-12-30T12:22:24.490004+00:00",
+  "last_updated": "2026-12-30T19:40:35.823609+00:00",
   "total_videos_analyzed": 687,
-  "total_channel_views": 0,
-  "median_views": 0,
+  "total_channel_views": 14043,
+  "median_views": 3,
   "pillar_analytics": {
     "General Science & Curiosities": {
       "video_count": 687,
-      "total_views": 0,
-      "avg_views_per_video": 0.0,
-      "avg_velocity_per_hour": 0.0,
-      "raw_performance_score": 1.0,
+      "total_views": 14043,
+      "avg_views_per_video": 20.4,
+      "avg_velocity_per_hour": 0.02,
+      "raw_performance_score": 14.7,
       "recommended_allocation_pct": 45.0
     }
   },
   "hook_analytics": {
     "Shock": {
       "attempts": 687,
-      "avg_views": 0.0,
-      "win_rate_pct": 0.0
+      "avg_views": 20.4,
+      "win_rate_pct": 48.5
     }
   },
-  "breakout_hits": [],
+  "breakout_hits": [
+    {
+      "title": "The Town That Has Been Burning For 60 Years #Shorts",
+      "topic": "The Town That Has Been Burning For 60 Years #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 1371,
+      "hook": ""
+    },
+    {
+      "title": "Nature's Immortal Secret #Shorts",
+      "topic": "Nature's Immortal Secret #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 1192,
+      "hook": ""
+    },
+    {
+      "title": "The Secret Frequency of the Hypogeum #Shorts",
+      "topic": "The Secret Frequency of the Hypogeum #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 949,
+      "hook": ""
+    },
+    {
+      "title": "The Invisible Monster Pulling Our Galaxy #Shorts",
+      "topic": "The Invisible Monster Pulling Our Galaxy #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 696,
+      "hook": ""
+    },
+    {
+      "title": "The Universe Could End Before You Finish This Sentence #Shorts",
+      "topic": "The Universe Could End Before You Finish This Sentence #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 631,
+      "hook": ""
+    }
+  ],
   "underperforming_patterns": [
     {
       "title": "Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts",
@@ -41,18 +77,46 @@
       "views": 0
     },
     {
-      "title": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
-      "topic": "Why FIFA's Most Broken Rule is Secretly a Cheat #Shorts",
-      "pillar": "General Science & Curiosities",
-      "views": 0
-    },
-    {
       "title": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "topic": "Why You Forget Everything As Soon As You Walk In A Room #Shorts",
       "pillar": "General Science & Curiosities",
       "views": 0
+    },
+    {
+      "title": "Why Kohli vs. Sachin is a Statistical Hallucination #Shorts",
+      "topic": "Why Kohli vs. Sachin is a Statistical Hallucination #Shorts",
+      "pillar": "General Science & Curiosities",
+      "views": 0
     }
   ],
-  "spin_off_recommendations": [],
-  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 High-contrast natural mysteries and ancient enigmas\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts', 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
+  "spin_off_recommendations": [
+    {
+      "parent_title": "The Town That Has Been Burning For 60 Years #Shorts",
+      "parent_views": 1371,
+      "suggested_sequels": [
+        "Part 2: What happened next with The Town That Has Been Burning For 60 Years #Shorts",
+        "The Secret Science Behind The Town That Has Been Burning For 60 Years #Shorts",
+        "3 Things Everyone Missed About The Town That Has Been Burning For 60 Years #Shorts"
+      ]
+    },
+    {
+      "parent_title": "Nature's Immortal Secret #Shorts",
+      "parent_views": 1192,
+      "suggested_sequels": [
+        "Part 2: What happened next with Nature's Immortal Secret #Shorts",
+        "The Secret Science Behind Nature's Immortal Secret #Shorts",
+        "3 Things Everyone Missed About Nature's Immortal Secret #Shorts"
+      ]
+    },
+    {
+      "parent_title": "The Secret Frequency of the Hypogeum #Shorts",
+      "parent_views": 949,
+      "suggested_sequels": [
+        "Part 2: What happened next with The Secret Frequency of the Hypogeum #Shorts",
+        "The Secret Science Behind The Secret Frequency of the Hypogeum #Shorts",
+        "3 Things Everyone Missed About The Secret Frequency of the Hypogeum #Shorts"
+      ]
+    }
+  ],
+  "ai_strategic_directive": "=== REAL-TIME CURIOUS BYTE CHANNEL INTELLIGENCE DIRECTIVE ===\n1. AUDIENCE CRAVING: Your audience generates 3x-5x higher engagement on: General Science & Curiosities. Prioritize these themes.\n2. WINNING HOOK ARCHETYPE: 'Shock Hook' is your channel's highest-converting opener. Deliver a visceral, high-stakes curiosity gap in the first 2 seconds.\n3. PROVEN BREAKOUT WINNERS (Model your upcoming scripts on these):\n   \u2022 'The Town That Has Been Burning For 60 Years #Shorts' (1371 views) / 'Nature's Immortal Secret #Shorts' (1192 views) / 'The Secret Frequency of the Hypogeum #Shorts' (949 views)\n4. UNDERPERFORMING PATTERNS (Avoid these angles):\n   \u2022 'Your Brain is Gaslighting You: The D\u00e9j\u00e0 Vu Glitch #Shorts', 'Why Eating Ice Cream Instantly Hacks Your Brain! #Shorts'\n5. RETENTION MANDATE: Keep narrative cuts under 4.5 seconds per beat. Never explain academic theory without immediate visual proof."
 }

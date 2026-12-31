@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-31T01:10:35.810761",
+  "updated_at": "2026-12-31T17:52:27.561792",
   "history": [
-    {
-      "timestamp": "2026-11-10T22:25:13.412809",
-      "date": "2026-11-10",
-      "ai_executive_summary": "Capitalizing on Deep Ocean & Subterranean Catastrophes surging across YouTube.",
-      "primary_hook_archetype": "Shock Hook",
-      "recommended_topics": [
-        "What Is Hiding At Point Nemo (The Deepest Ocean Abyss)",
-        "The Subterranean Fire Burning For 60 Years (Part 2)",
-        "The Impossible Roman Harbor That Concrete Cured Underwater"
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 50,
-        "Ancient Wonders & Archaeological Enigmas": 30,
-        "Space & Universal Paradoxes": 10,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-12T01:24:56.033984",
       "date": "2026-11-12",
@@ -1523,6 +1506,23 @@
         "The 'Rain Shadow' Scam: Why the Western Ghats are legally stealing rain from your region in Karnataka to pamper Kerala, and why your city's drought isn't an accident.",
         "The 'Offside' Conspiracy: Why football's most hated rule was literally invented to stop teams from being too fast, and why your favorite striker is being nerfed by the refs.",
         "The 'Phantom Vibration' Glitch: Your brain is so addicted to your phone that it\u2019s hallucinating signals, proving your nervous system is literally 'tethered' to your tech."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:52:27.561480",
+      "date": "2026-12-31",
+      "ai_executive_summary": "We are aggressively shifting to 'Gaslighting the Viewer' by framing their daily physiological experiences and sports fandom as deliberate systemic failures. By turning relatable annoyances into 'conspiracies,' we compel viewers to defend their reality in the comments.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Kohli vs. Sachin' Stats Lie: How 'Strike Rate' metrics are intentionally weighted to favor current players while burying the legendary consistency of the 90s.",
+        "The 'Referees Are Blind' Rule: Why the 'Umpire's Call' in cricket was specifically designed to ensure the most popular teams aren't knocked out by close decisions.",
+        "The 'Sleep Twitch' Glitch: Why your brain thinks you're falling to your death the moment you drift off, and why your nervous system is literally panicking at your relaxation."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

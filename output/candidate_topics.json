@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-31T17:52:25.515729",
+  "updated_at": "2027-01-01T01:27:34.565054",
   "total_candidates": 90,
   "candidates": [
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "viral_potential_score": 72,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+    },
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
@@ -26,13 +33,6 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "viral_potential_score": 72,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "The zombie fungus that inspired \u201cThe Last of Us\u201d has a disturbing new secret",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
@@ -43,6 +43,13 @@
       "topic": "A bizarre contagious cancer is spreading from fish to fish",
       "viral_potential_score": 66,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Scientists unlock nature\u2019s secret recipe for a rare cancer-fighting compound",
+      "viral_potential_score": 66,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm"
     },
     {
       "source": "ScienceDaily",
@@ -190,6 +197,13 @@
       "topic": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "A grad student\u2019s \u201ccrazy\u201d idea led to a major breakthrough in aging research",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm"
     },
     {
       "source": "ScienceDaily",
@@ -348,6 +362,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "This mysterious \u201cblind snake\u201d has been hiding in plain sight for over 120 years",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
@@ -400,27 +421,6 @@
       "topic": "South Pole Telescope reveals the clearest map yet of the invisible universe",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "How powerful forces near Japan helped rip Baja California away from Mexico",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "Scientists discover a surprising reason why your heart can\u2019t heal itself",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
     }
   ]
 }

@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-31T17:52:27.561792",
+  "updated_at": "2027-01-01T01:27:36.609113",
   "history": [
-    {
-      "timestamp": "2026-11-12T01:24:56.033984",
-      "date": "2026-11-12",
-      "ai_executive_summary": "Capitalizing on Deep Ocean & Subterranean Catastrophes surging across YouTube.",
-      "primary_hook_archetype": "Shock Hook",
-      "recommended_topics": [
-        "What Is Hiding At Point Nemo (The Deepest Ocean Abyss)",
-        "The Subterranean Fire Burning For 60 Years (Part 2)",
-        "The Impossible Roman Harbor That Concrete Cured Underwater"
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 50,
-        "Ancient Wonders & Archaeological Enigmas": 30,
-        "Space & Universal Paradoxes": 10,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-13T01:31:59.305103",
       "date": "2026-11-13",
@@ -1523,6 +1506,23 @@
         "The 'Kohli vs. Sachin' Stats Lie: How 'Strike Rate' metrics are intentionally weighted to favor current players while burying the legendary consistency of the 90s.",
         "The 'Referees Are Blind' Rule: Why the 'Umpire's Call' in cricket was specifically designed to ensure the most popular teams aren't knocked out by close decisions.",
         "The 'Sleep Twitch' Glitch: Why your brain thinks you're falling to your death the moment you drift off, and why your nervous system is literally panicking at your relaxation."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2027-01-01T01:27:36.608923",
+      "date": "2027-01-01",
+      "ai_executive_summary": "We are accelerating the 'Weaponized Relatability' strategy by framing physical triggers and sports biases as intentional systemic glitches to maximize audience tribalism and comment-section heat.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Battery-Gate' Truth: Why your phone percentage drops faster when it's cold, and how tech giants use 'thermal throttling' to force you into an upgrade.",
+        "The 'Handball' Hoax: Why football's rulebook is intentionally vague to let referees decide matches, and why your team is definitely getting cheated.",
+        "The 'Hypnic Jerk' Glitch: Why your brain creates a fake 'falling' sensation every time you fall asleep, and why it's technically a failed evolutionary safety check."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

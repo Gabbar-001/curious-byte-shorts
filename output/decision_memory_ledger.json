@@ -1,23 +1,6 @@
 {
-  "updated_at": "2027-01-01T01:27:36.609113",
+  "updated_at": "2027-01-01T17:52:16.971796",
   "history": [
-    {
-      "timestamp": "2026-11-13T01:31:59.305103",
-      "date": "2026-11-13",
-      "ai_executive_summary": "We are pivoting toward 'Impossible Science Paradoxes' to mirror the 49M-view Banach-Tarski success, replacing pure mystery with cognitive dissonance to maximize retention and repeat-viewing.",
-      "primary_hook_archetype": "Paradox Hook",
-      "recommended_topics": [
-        "The Zeno's Paradox: Why you can technically never reach the door you are walking toward.",
-        "The 12km Kola Hole: Why we stopped drilling just as we heard 'screams' from the deep crust.",
-        "The 'Ship of Theseus': If every part of you is replaced, are you still the same person?"
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 20,
-        "Ancient Wonders & Archaeological Enigmas": 20,
-        "Space & Universal Paradoxes": 50,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-14T01:38:02.725731",
       "date": "2026-11-14",
@@ -1523,6 +1506,23 @@
         "The 'Battery-Gate' Truth: Why your phone percentage drops faster when it's cold, and how tech giants use 'thermal throttling' to force you into an upgrade.",
         "The 'Handball' Hoax: Why football's rulebook is intentionally vague to let referees decide matches, and why your team is definitely getting cheated.",
         "The 'Hypnic Jerk' Glitch: Why your brain creates a fake 'falling' sensation every time you fall asleep, and why it's technically a failed evolutionary safety check."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:52:16.971626",
+      "date": "2027-01-01",
+      "ai_executive_summary": "We are sharpening our 'Weaponized Relatability' by framing common life experiences as intentional, antagonistic design flaws to force viewers to voice their frustration in the comments. By pinning personal physical glitches and sports rivalries against 'hidden' systems, we trigger a 'me vs. the world' defensive bias.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'iPhone vs Samsung' Refresh Rate Lie: Why manufacturers intentionally hide 'screen lag' in your settings to save battery life, and how they are lying to you about your device's actual performance.",
+        "The 'Third Umpire' Corruption: Why the Cricket DRS 'Projected Path' is a mathematical estimation designed to protect the reputations of human umpires rather than provide justice.",
+        "The 'Pee Shiver' Glitch: Why your body sends a violent electrical surge through your spine every time you finish peeing, and why your nervous system is literally 'short-circuiting' in public."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

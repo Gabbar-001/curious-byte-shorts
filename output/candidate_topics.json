@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:52:14.480667",
+  "updated_at": "2027-01-02T01:28:32.469731",
   "total_candidates": 90,
   "candidates": [
     {
@@ -101,13 +101,6 @@
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
     },
     {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "James Webb spots a monster black hole from the dawn of time",
-      "viral_potential_score": 66,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
-    },
-    {
       "source": "Phys.org Space",
       "pillar": "Space & Universal Paradoxes",
       "topic": "How life could survive Mars' harsh conditions",
@@ -176,6 +169,13 @@
       "topic": "Scientists discover a surprisingly human trait in baboons",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
     },
     {
       "source": "ScienceDaily",
@@ -404,6 +404,13 @@
     {
       "source": "ScienceDaily",
       "pillar": "Catastrophic Earth & Natural Anomalies",
+      "topic": "Why the world\u2019s best coffee could taste worse in the future",
+      "viral_potential_score": 60,
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm"
+    },
+    {
+      "source": "ScienceDaily",
+      "pillar": "Catastrophic Earth & Natural Anomalies",
       "topic": "The mummy\u2019s curse may be real, but it\u2019s not supernatural",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm"
@@ -414,13 +421,6 @@
       "topic": "Archaeologists uncover a 3,800-year-old burial mystery on Spain\u2019s coast",
       "viral_potential_score": 60,
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
-    },
-    {
-      "source": "ScienceDaily",
-      "pillar": "Catastrophic Earth & Natural Anomalies",
-      "topic": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-      "viral_potential_score": 60,
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
     }
   ]
 }

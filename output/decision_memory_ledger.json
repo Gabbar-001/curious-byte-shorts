@@ -1,23 +1,6 @@
 {
-  "updated_at": "2027-01-01T17:52:16.971796",
+  "updated_at": "2027-01-02T01:28:34.427591",
   "history": [
-    {
-      "timestamp": "2026-11-14T01:38:02.725731",
-      "date": "2026-11-14",
-      "ai_executive_summary": "We are blending the 'Cognitive Dissonance' of high-performing paradoxes with the 'Visceral Fear' of the deep-sea pillar to maximize retention through existential unease. By framing physical impossibilities as 'glitches in reality,' we force the audience to re-watch the final loop to resolve the tension.",
-      "primary_hook_archetype": "Paradox Hook",
-      "recommended_topics": [
-        "The 4th Dimension Reality: Why your shadow proves you are only seeing a slice of yourself.",
-        "Point Nemo is 'Screaming': Why modern satellite sensors are picking up organized rhythmic pulses from the world's most remote location.",
-        "The Baghdad Battery Paradox: Evidence that electricity was used 2,000 years before it was 'invented'."
-      ],
-      "pillar_weights": {
-        "Catastrophic Earth & Natural Anomalies": 35,
-        "Ancient Wonders & Archaeological Enigmas": 25,
-        "Space & Universal Paradoxes": 30,
-        "Dark Science & Human Body Mysteries": 10
-      }
-    },
     {
       "timestamp": "2026-11-14T11:01:00.809454",
       "date": "2026-11-14",
@@ -1523,6 +1506,23 @@
         "The 'iPhone vs Samsung' Refresh Rate Lie: Why manufacturers intentionally hide 'screen lag' in your settings to save battery life, and how they are lying to you about your device's actual performance.",
         "The 'Third Umpire' Corruption: Why the Cricket DRS 'Projected Path' is a mathematical estimation designed to protect the reputations of human umpires rather than provide justice.",
         "The 'Pee Shiver' Glitch: Why your body sends a violent electrical surge through your spine every time you finish peeing, and why your nervous system is literally 'short-circuiting' in public."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2027-01-02T01:28:34.427364",
+      "date": "2027-01-02",
+      "ai_executive_summary": "We are pivoting to 'Aggressive Antagonism' by framing personal bodily functions and consumer choices as deliberate design flaws, forcing the viewer to feel like they are being manipulated by their own hardware and governing bodies.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Camera-Gate' Scam: Why iPhone sensors are programmed to prioritize skin-tone 'beautification' over reality, making you look like a different person than the one in the mirror.",
+        "The 'Home-Ground Rigging' Mystery: Why cricket stadiums are intentionally engineered with different boundary sizes to manipulate the stats of specific power-hitters.",
+        "The 'Doorway Forgetting' Glitch: Why your brain literally 'deletes' your current goal the second you walk through a door, and why your memory is functionally broken."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,

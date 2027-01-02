@@ -1,23 +1,6 @@
 {
-  "updated_at": "2027-01-02T01:28:34.427591",
+  "updated_at": "2027-01-02T17:52:10.030182",
   "history": [
-    {
-      "timestamp": "2026-11-14T11:01:00.809454",
-      "date": "2026-11-14",
-      "ai_executive_summary": "We are pivoting away from abstract existential dread to relatable, high-retention 'human-centric' content that makes viewers feel understood and amused. By focusing on the 'glitches' in their own daily lives, we turn the channel into a daily destination for 'Oh, it's not just me!' moments.",
-      "primary_hook_archetype": "High-Stakes Negation",
-      "recommended_topics": [
-        "Why you suddenly 'jerk' awake right as you're falling asleep (The Hypnic Jerk Glitch)",
-        "Why you walk into a room and instantly forget why you went in there (The Doorway Effect)",
-        "Why your microwave beep is literally designed to make you feel anxious"
-      ],
-      "pillar_weights": {
-        "Everyday Human Body Glitches & Quirks": 35,
-        "Hilarious Human Behavior & Everyday Psychology": 30,
-        "Bizarre Secrets Behind Daily Life Objects": 20,
-        "Daily Food & Bodily Operation Mysteries": 15
-      }
-    },
     {
       "timestamp": "2026-11-14T11:06:27.305890",
       "date": "2026-11-14",
@@ -1523,6 +1506,23 @@
         "The 'Camera-Gate' Scam: Why iPhone sensors are programmed to prioritize skin-tone 'beautification' over reality, making you look like a different person than the one in the mirror.",
         "The 'Home-Ground Rigging' Mystery: Why cricket stadiums are intentionally engineered with different boundary sizes to manipulate the stats of specific power-hitters.",
         "The 'Doorway Forgetting' Glitch: Why your brain literally 'deletes' your current goal the second you walk through a door, and why your memory is functionally broken."
+      ],
+      "pillar_weights": {
+        "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
+        "Crazy Sports Mysteries & Bizarre Rules": 25,
+        "Everyday Human Body Glitches & Quirks": 25,
+        "Hilarious Human Behavior & Bizarre Object Secrets": 25
+      }
+    },
+    {
+      "timestamp": "2027-01-02T17:52:10.030114",
+      "date": "2027-01-02",
+      "ai_executive_summary": "We are doubling down on 'Weaponized Insecurity' by framing common physical behaviors and consumer choices as involuntary failures, forcing viewers to vent their frustration in the comments. By positioning these glitches as 'conspiracies,' we transform passive viewers into defensive, highly active participants.",
+      "primary_hook_archetype": "High-Stakes Negation",
+      "recommended_topics": [
+        "The 'Battery-Life' Gaslight: Why Samsung and iPhone intentionally simulate 'charging' to 100% when the cell is actually at 90% to prevent you from panicking about your phone's aging health.",
+        "The 'Offside' Fix: Why football rules are specifically rigged to prevent defenders from standing still, effectively forcing players to run themselves into the ground for 'entertainment'.",
+        "The 'Voice-Cringe' Glitch: Why you hate the sound of your own recorded voice\u2014it\u2019s not you being weird, it\u2019s a physiological design flaw where your skull distorts your own audio frequency."
       ],
       "pillar_weights": {
         "Mind-Blowing Head-to-Head Comparisons & Versus Battles": 25,
